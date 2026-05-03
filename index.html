@@ -19,50 +19,65 @@
 </head>
 <body data-theme="light" data-font-size="medium">
 
-  <!-- ====================== شريط التقدّم العلوي ====================== -->
+  <!-- ====================== شريط التقدّم العلوي (رفيع جداً) ====================== -->
   <div class="global-progress" aria-hidden="true">
     <div id="globalProgressFill" class="global-progress__fill"></div>
   </div>
 
-  <!-- ====================== شريط التنقل العلوي ====================== -->
-  <header class="navbar" role="banner">
-    <div class="navbar__inner">
-      <a href="#hero" class="navbar__brand" aria-label="الصفحة الرئيسية">
-        <span class="navbar__logo" aria-hidden="true">⚗️</span>
-        <span class="navbar__title">الألكينات</span>
-        <span class="navbar__subtitle">9-2</span>
+  <!-- ====================== زرّ فتح القائمة الجانبية ====================== -->
+  <button class="drawer-toggle" id="drawerToggle" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="sideDrawer">
+    <span class="drawer-toggle__bar"></span>
+    <span class="drawer-toggle__bar"></span>
+    <span class="drawer-toggle__bar"></span>
+  </button>
+
+  <!-- ====================== خلفية القائمة الجانبية ====================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <!-- ====================== القائمة الجانبية ====================== -->
+  <aside class="drawer" id="sideDrawer" aria-hidden="true" aria-label="التنقل الرئيسي">
+    <header class="drawer__head">
+      <a href="#hero" class="drawer__brand" data-section="hero">
+        <span class="drawer__logo" aria-hidden="true">⚗️</span>
+        <div>
+          <span class="drawer__title">الألكينات</span>
+          <span class="drawer__subtitle">الكيمياء · الصف 11 · 9-2</span>
+        </div>
       </a>
+      <button class="drawer__close" id="drawerClose" aria-label="إغلاق القائمة">✕</button>
+    </header>
 
-      <button class="navbar__toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
-        <span></span><span></span><span></span>
+    <nav class="drawer__nav" id="primaryNav" aria-label="شرائح الدرس">
+      <a href="#hero" data-section="hero"><span class="drawer__nav-num">01</span><span class="drawer__nav-label">🏠 الرئيسية</span></a>
+      <a href="#avatar" data-section="avatar"><span class="drawer__nav-num">02</span><span class="drawer__nav-label">👨‍🏫 المعلّم</span></a>
+      <a href="#objectives" data-section="objectives"><span class="drawer__nav-num">03</span><span class="drawer__nav-label">🎯 الأهداف</span></a>
+      <a href="#video" data-section="video"><span class="drawer__nav-num">04</span><span class="drawer__nav-label">📺 الفيديو</span></a>
+      <a href="#lab" data-section="lab"><span class="drawer__nav-num">05</span><span class="drawer__nav-label">⚛️ المختبر</span></a>
+      <a href="#games" data-section="games"><span class="drawer__nav-num">06</span><span class="drawer__nav-label">🎮 الأنشطة</span></a>
+      <a href="#ar" data-section="ar"><span class="drawer__nav-num">07</span><span class="drawer__nav-label">🥽 الواقع المعزز</span></a>
+      <a href="#tutor" data-section="tutor"><span class="drawer__nav-num">08</span><span class="drawer__nav-label">🤖 المساعد</span></a>
+      <a href="#quiz" data-section="quiz"><span class="drawer__nav-num">09</span><span class="drawer__nav-label">📝 التقييم</span></a>
+      <a href="#certificate" data-section="certificate"><span class="drawer__nav-num">10</span><span class="drawer__nav-label">🏆 الشهادة</span></a>
+      <a href="#dashboard" data-section="dashboard"><span class="drawer__nav-num">11</span><span class="drawer__nav-label">📊 لوحة التقدّم</span></a>
+    </nav>
+
+    <div class="drawer__tools">
+      <button id="guideBtn" class="tool-btn" aria-label="دليل الاستخدام" title="دليل الاستخدام">
+        <span aria-hidden="true">❓</span>
       </button>
-
-      <nav class="navbar__nav" id="primaryNav" aria-label="التنقل الرئيسي">
-        <a href="#hero" data-section="hero">🏠 الرئيسية</a>
-        <a href="#avatar" data-section="avatar">👨‍🏫 المعلّم</a>
-        <a href="#objectives" data-section="objectives">🎯 الأهداف</a>
-        <a href="#video" data-section="video">📺 الفيديو</a>
-        <a href="#lab" data-section="lab">⚛️ المختبر</a>
-        <a href="#games" data-section="games">🎮 الأنشطة</a>
-        <a href="#ar" data-section="ar">🥽 الواقع المعزز</a>
-        <a href="#tutor" data-section="tutor">🤖 المساعد</a>
-        <a href="#quiz" data-section="quiz">📝 التقييم</a>
-        <a href="#certificate" data-section="certificate">🏆 الشهادة</a>
-      </nav>
-
-      <div class="navbar__tools">
-        <button id="guideBtn" class="tool-btn" aria-label="دليل الاستخدام" title="دليل الاستخدام">
-          <span aria-hidden="true">❓</span>
-        </button>
-        <button id="fontSizeBtn" class="tool-btn" aria-label="تكبير حجم الخط" title="حجم الخط (3 مستويات)">
-          <span aria-hidden="true">A+</span>
-        </button>
-        <button id="themeBtn" class="tool-btn" aria-label="تبديل الوضع الداكن" title="وضع داكن/فاتح">
-          <span aria-hidden="true">🌙</span>
-        </button>
-      </div>
+      <button id="fontSizeBtn" class="tool-btn" aria-label="تكبير حجم الخط" title="حجم الخط (3 مستويات)">
+        <span aria-hidden="true">A+</span>
+      </button>
+      <button id="themeBtn" class="tool-btn" aria-label="تبديل الوضع الداكن" title="وضع داكن/فاتح">
+        <span aria-hidden="true">🌙</span>
+      </button>
     </div>
-  </header>
+
+    <footer class="drawer__foot">
+      <img src="assets/images/school-logo.svg" alt="شعار المدرسة" />
+      <p>مدرسة الإمام محمد بن عبدالله الخليلي</p>
+    </footer>
+  </aside>
 
   <main id="mainContent" class="slides-container">
     <div class="slides-track" id="slidesTrack">
@@ -684,28 +699,37 @@
             </div>
           </div>
         </div>
+
+        <!-- بطاقة معلومات المدرسة + زر إعادة التعيين -->
+        <div class="dash-school glass">
+          <img src="assets/images/school-logo.svg" alt="شعار المدرسة" class="dash-school__logo" />
+          <div class="dash-school__info">
+            <p class="dash-school__title">مدرسة الإمام محمد بن عبدالله الخليلي</p>
+            <p class="dash-school__sub">© 2026 درس تفاعلي · الكيمياء 9-2 · سلطنة عُمان</p>
+          </div>
+          <button id="resetProgressBtn" class="next-btn">🔄 إعادة تعيين تقدّمي</button>
+        </div>
       </div>
     </section>
 
     </div><!-- /.slides-track -->
   </main>
 
-  <!-- ====================== شريط التحكّم بين الشرائح ====================== -->
-  <nav class="slide-controls" id="slideControls" aria-label="التنقل بين الشرائح">
-    <button id="prevSlideBtn" class="slide-btn" type="button" aria-label="الشريحة السابقة">
-      <span aria-hidden="true">⟶</span> السابق
-    </button>
+  <!-- ====================== أزرار التنقل العائمة بين الشرائح ====================== -->
+  <button class="slide-arrow slide-arrow--prev" id="prevSlideBtn" type="button" aria-label="الشريحة السابقة">
+    <span aria-hidden="true">›</span>
+  </button>
+  <button class="slide-arrow slide-arrow--next" id="nextSlideBtn" type="button" aria-label="الشريحة التالية">
+    <span aria-hidden="true">‹</span>
+  </button>
 
-    <div class="slide-dots" id="slideDots" role="tablist" aria-label="انتقل إلى شريحة"></div>
-
-    <span class="slide-counter">
-      الشريحة <strong id="slideCurrent">1</strong> / <span id="slideTotal">11</span>
+  <!-- عدّاد + نقاط شريحة عائمة (تظهر بشفافية ثم تختفي) -->
+  <div class="slide-mini" id="slideMini">
+    <span class="slide-mini__counter">
+      <strong id="slideCurrent">1</strong> / <span id="slideTotal">11</span>
     </span>
-
-    <button id="nextSlideBtn" class="slide-btn slide-btn--primary" type="button" aria-label="الشريحة التالية">
-      التالي <span aria-hidden="true">⟵</span>
-    </button>
-  </nav>
+    <div class="slide-mini__dots" id="slideDots" role="tablist" aria-label="انتقل إلى شريحة"></div>
+  </div>
 
   <!-- ====================== المساعد الذكي العائم ====================== -->
   <button id="chatFab" class="chat-fab" aria-label="فتح المساعد الذكي" aria-expanded="false">
@@ -798,19 +822,8 @@
     </div>
   </div>
 
-  <!-- ====================== التذييل ====================== -->
-  <footer class="site-foot">
-    <div class="site-foot__inner">
-      <div class="site-foot__brand">
-        <img src="assets/images/school-logo.svg" alt="شعار المدرسة" class="site-foot__logo" />
-        <div>
-          <p class="site-foot__title">مدرسة الإمام محمد بن عبدالله الخليلي</p>
-          <p class="site-foot__sub">© 2026 درس تفاعلي · الكيمياء 9-2 · سلطنة عُمان</p>
-        </div>
-      </div>
-      <button id="resetProgressBtn" class="link-btn">🔄 إعادة تعيين تقدّمي</button>
-    </div>
-  </footer>
+  <!-- التذييل العائم محذوف — معلومات المدرسة الآن داخل القائمة الجانبية + لوحة التقدّم -->
+
 
   <!-- ====================== السكربتات ====================== -->
   <script src="https://www.youtube.com/iframe_api"></script>

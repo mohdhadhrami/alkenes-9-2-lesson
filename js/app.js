@@ -22,23 +22,47 @@
      1. التنقّل + القائمة المتجاوبة + التمرير الناعم
      ============================================================ */
   function initNav() {
-    const toggle = byId('navToggle');
-    const nav = byId('primaryNav');
-    if (toggle && nav) {
-      toggle.addEventListener('click', () => {
-        const open = nav.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', open);
-      });
+    const drawer = byId('sideDrawer');
+    const toggle = byId('drawerToggle');
+    const closeBtn = byId('drawerClose');
+    const backdrop = byId('drawerBackdrop');
+
+    function openDrawer() {
+      drawer?.classList.add('is-open');
+      drawer?.setAttribute('aria-hidden', 'false');
+      backdrop?.classList.add('is-open');
+      backdrop?.setAttribute('aria-hidden', 'false');
+      toggle?.classList.add('is-open');
+      toggle?.setAttribute('aria-expanded', 'true');
+    }
+    function closeDrawer() {
+      drawer?.classList.remove('is-open');
+      drawer?.setAttribute('aria-hidden', 'true');
+      backdrop?.classList.remove('is-open');
+      backdrop?.setAttribute('aria-hidden', 'true');
+      toggle?.classList.remove('is-open');
+      toggle?.setAttribute('aria-expanded', 'false');
     }
 
-    // روابط شريط التنقل → ينقل إلى الشريحة المقابلة
-    nav?.querySelectorAll('a[data-section]').forEach(a => {
+    toggle?.addEventListener('click', () => {
+      const isOpen = drawer?.classList.contains('is-open');
+      isOpen ? closeDrawer() : openDrawer();
+    });
+    closeBtn?.addEventListener('click', closeDrawer);
+    backdrop?.addEventListener('click', closeDrawer);
+
+    // إغلاق على Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer?.classList.contains('is-open')) closeDrawer();
+    });
+
+    // روابط القائمة الجانبية → تنتقل إلى الشريحة وتغلق القائمة
+    drawer?.querySelectorAll('a[data-section]').forEach(a => {
       a.addEventListener('click', (e) => {
         e.preventDefault();
-        nav.classList.remove('open');
-        toggle?.setAttribute('aria-expanded', 'false');
         const id = a.dataset.section;
         if (window.SlidesModule) window.SlidesModule.goToId(id);
+        closeDrawer();
       });
     });
 
@@ -143,9 +167,9 @@
       // حالات نشاط
       slides.forEach((s, i) => s.el.classList.toggle('is-active', i === n));
 
-      // النقاط + روابط شريط التنقل
+      // النقاط + روابط القائمة الجانبية
       $$('.slide-dot').forEach((d, i) => d.classList.toggle('active', i === n));
-      $$('.navbar__nav a[data-section]').forEach(a =>
+      $$('.drawer__nav a[data-section]').forEach(a =>
         a.classList.toggle('active', a.dataset.section === slides[n].id)
       );
 
