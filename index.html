@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="درس تفاعلي رقمي عن الألكينات وتفاعلاتها — الكيمياء، الصف الحادي عشر، سلطنة عُمان" />
+  <meta name="theme-color" content="#006d77" />
+  <title>الألكينات وتفاعلاتها — درس تفاعلي 9-2</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+</head>
+<body data-theme="light" data-font-size="medium">
+
+  <!-- ====================== شريط التقدّم العلوي ====================== -->
+  <div class="global-progress" aria-hidden="true">
+    <div id="globalProgressFill" class="global-progress__fill"></div>
+  </div>
+
+  <!-- ====================== شريط التنقل العلوي ====================== -->
+  <header class="navbar" role="banner">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__brand" aria-label="الصفحة الرئيسية">
+        <span class="navbar__logo" aria-hidden="true">⚗️</span>
+        <span class="navbar__title">الألكينات</span>
+        <span class="navbar__subtitle">9-2</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navbar__nav" id="primaryNav" aria-label="التنقل الرئيسي">
+        <a href="#hero" data-section="hero">🏠 الرئيسية</a>
+        <a href="#avatar" data-section="avatar">👨‍🏫 المعلّم</a>
+        <a href="#objectives" data-section="objectives">🎯 الأهداف</a>
+        <a href="#video" data-section="video">📺 الفيديو</a>
+        <a href="#lab" data-section="lab">⚛️ المختبر</a>
+        <a href="#games" data-section="games">🎮 الأنشطة</a>
+        <a href="#ar" data-section="ar">🥽 الواقع المعزز</a>
+        <a href="#tutor" data-section="tutor">🤖 المساعد</a>
+        <a href="#quiz" data-section="quiz">📝 التقييم</a>
+        <a href="#certificate" data-section="certificate">🏆 الشهادة</a>
+      </nav>
+
+      <div class="navbar__tools">
+        <button id="guideBtn" class="tool-btn" aria-label="دليل الاستخدام" title="دليل الاستخدام">
+          <span aria-hidden="true">❓</span>
+        </button>
+        <button id="fontSizeBtn" class="tool-btn" aria-label="تكبير حجم الخط" title="حجم الخط (3 مستويات)">
+          <span aria-hidden="true">A+</span>
+        </button>
+        <button id="themeBtn" class="tool-btn" aria-label="تبديل الوضع الداكن" title="وضع داكن/فاتح">
+          <span aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent" class="slides-container">
+    <div class="slides-track" id="slidesTrack">
+
+    <!-- ====================== 1. القسم البطل (Hero) ====================== -->
+    <section id="hero" class="hero slide" aria-labelledby="heroTitle">
+      <div class="floating-molecules" aria-hidden="true">
+        <svg class="mol mol--1" viewBox="0 0 80 80"><circle cx="40" cy="40" r="14" fill="#83c5be"/><text x="40" y="46" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">C</text></svg>
+        <svg class="mol mol--2" viewBox="0 0 80 80"><circle cx="40" cy="40" r="10" fill="#ffddd2"/><text x="40" y="45" text-anchor="middle" font-size="13" fill="#1d3557" font-weight="bold">H</text></svg>
+        <svg class="mol mol--3" viewBox="0 0 80 80"><circle cx="40" cy="40" r="14" fill="#83c5be"/><text x="40" y="46" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">C</text></svg>
+        <svg class="mol mol--4" viewBox="0 0 80 80"><circle cx="40" cy="40" r="10" fill="#ffddd2"/><text x="40" y="45" text-anchor="middle" font-size="13" fill="#1d3557" font-weight="bold">H</text></svg>
+        <svg class="mol mol--5" viewBox="0 0 80 80"><circle cx="40" cy="40" r="12" fill="#2a9d8f"/><text x="40" y="45" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">C=C</text></svg>
+        <svg class="mol mol--6" viewBox="0 0 80 80"><circle cx="40" cy="40" r="10" fill="#ffddd2"/><text x="40" y="45" text-anchor="middle" font-size="13" fill="#1d3557" font-weight="bold">H</text></svg>
+      </div>
+
+      <div class="hero__content glass">
+        <span class="hero__badge">📘 الكيمياء — الصف الحادي عشر</span>
+        <h1 id="heroTitle" class="hero__title">اكتشف عالم الألكينات</h1>
+        <p class="hero__subtitle">رحلة تفاعلية في كيمياء الروابط المزدوجة</p>
+        <p class="hero__meta">سلطنة عُمان · الوحدة التاسعة · الدرس 9-2 · 60–75 دقيقة</p>
+
+        <button class="cta-btn pulse" id="startJourneyBtn" type="button">
+          ابدأ الرحلة <span aria-hidden="true">🚀</span>
+        </button>
+
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__num" id="statSections">10</span><span class="stat__label">أقسام</span></div>
+          <div class="stat"><span class="stat__num" id="statQuestions">17</span><span class="stat__label">سؤالاً</span></div>
+          <div class="stat"><span class="stat__num" id="statBadges">4</span><span class="stat__label">شارات</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 2. المعلّم الافتراضي (HeyGen) ====================== -->
+    <section id="avatar" class="section section--avatar slide" aria-labelledby="avatarTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">02</span>
+          <h2 id="avatarTitle" class="section__title">ترحيب من معلّمك الافتراضي</h2>
+          <p class="section__lead">اضغط زر التشغيل لتستمع إلى المقدمة من المعلّم الافتراضي قبل البدء.</p>
+        </header>
+
+        <div class="avatar-container glass">
+          <div class="aspect-16-9">
+            <iframe
+              src="https://app.heygen.com/embeds/b22e467d54174ce583af5c51021a3a22"
+              title="HeyGen Avatar - معلّم الكيمياء الافتراضي"
+              frameborder="0"
+              allow="encrypted-media; fullscreen;"
+              allowfullscreen
+              loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="objectives" type="button">تابع للقسم التالي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 3. أهداف التعلم (Bloom) ====================== -->
+    <section id="objectives" class="section section--objectives slide" aria-labelledby="objectivesTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">03</span>
+          <h2 id="objectivesTitle" class="section__title">أهداف التعلم</h2>
+          <p class="section__lead">ستة أهداف متدرجة وفق تصنيف بلوم المُعدَّل — مرّر الفأرة فوق البطاقة لرؤية مثال تطبيقي.</p>
+        </header>
+
+        <div class="flip-grid">
+          <article class="flip-card" tabindex="0" data-level="remember">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#2a9d8f">
+                <span class="flip-card__icon">🟢</span>
+                <h3>تذكُّر</h3>
+                <p>يستنتج الصيغة العامة للألكينات <strong>C<sub>n</sub>H<sub>2n</sub></strong>.</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#2a9d8f">
+                <h4>مثال تطبيقي</h4>
+                <p>ما الصيغة الجزيئية للبيوتين الذي يحتوي على 4 ذرات كربون؟ <br><strong>C₄H₈</strong></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" data-level="understand">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#118ab2">
+                <span class="flip-card__icon">🔵</span>
+                <h3>فهم</h3>
+                <p>يفسّر التهجين <strong>sp²</strong> في الرابطة المزدوجة (σ + π).</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#118ab2">
+                <h4>مثال تطبيقي</h4>
+                <p>كل ذرة كربون مهجّنة sp² ترتبط بثلاث ذرات بزاوية 120°، والمدار p غير المهجَّن يكوّن رابطة π.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" data-level="apply">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#ffd166">
+                <span class="flip-card__icon">🟡</span>
+                <h3>تطبيق</h3>
+                <p>يكتب معادلات موزونة لتفاعلات الإضافة على الألكينات.</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#ffd166">
+                <h4>مثال تطبيقي</h4>
+                <p>CH₂=CH₂ + Br₂ → CH₂Br—CH₂Br <br>(1،2-ثنائي بروميد الإيثان)</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" data-level="analyze">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#ef8354">
+                <span class="flip-card__icon">🟠</span>
+                <h3>تحليل</h3>
+                <p>يحلّل آلية تفاعل الإضافة الإلكتروفيلية خطوة بخطوة.</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#ef8354">
+                <h4>مثال تطبيقي</h4>
+                <p>هجوم الإلكترونات π على H<sup>+</sup> ← تكوين كربوكاتيون ← هجوم Br<sup>−</sup> على الكربون الموجب.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" data-level="evaluate">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#e63946">
+                <span class="flip-card__icon">🔴</span>
+                <h3>تقويم</h3>
+                <p>يطبّق قاعدة <strong>ماركوفنيكوف</strong> لتحديد الناتج الرئيسي.</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#e63946">
+                <h4>مثال تطبيقي</h4>
+                <p>CH₃—CH=CH₂ + HBr → CH₃—CHBr—CH₃ (الناتج الرئيسي).</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" data-level="create">
+            <div class="flip-card__inner">
+              <div class="flip-card__front" style="--lvl:#9d4edd">
+                <span class="flip-card__icon">🟣</span>
+                <h3>إبداع</h3>
+                <p>يصمّم مخطّطاً متشعّباً لتفاعلات الألكينات الصناعية.</p>
+              </div>
+              <div class="flip-card__back" style="--lvl:#9d4edd">
+                <h4>مثال تطبيقي</h4>
+                <p>من الإيثين: بلمرة → بولي إيثيلين، إماهة → إيثانول، أكسدة → إيثيلين أكسيد.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="video" type="button">انتقل للفيديو التفاعلي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 4. الفيديو التفاعلي ====================== -->
+    <section id="video" class="section section--video slide" aria-labelledby="videoTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">04</span>
+          <h2 id="videoTitle" class="section__title">الفيديو التفاعلي</h2>
+          <p class="section__lead">شاهد الفيديو وأجب عن الأسئلة التي تظهر في توقيتاتها — لا يمكن تجاوز السؤال إلا بإجابة صحيحة.</p>
+        </header>
+
+        <div class="video-wrapper">
+          <div class="video-stage">
+            <div class="aspect-16-9">
+              <div id="ytPlayer"></div>
+            </div>
+
+            <!-- شريط التحكم المخصّص -->
+            <div class="video-controls" id="videoControls">
+              <button id="playPauseBtn" class="video-btn" aria-label="تشغيل/إيقاف">▶</button>
+              <div class="video-progress" id="videoProgress" tabindex="0" aria-label="شريط تقدّم الفيديو">
+                <div id="videoProgressFill" class="video-progress__fill"></div>
+                <div id="videoMarkers" class="video-progress__markers"></div>
+              </div>
+              <span id="videoTime" class="video-time">00:00 / 00:00</span>
+              <span id="videoScore" class="video-score">⭐ <span id="videoScoreNum">0</span></span>
+            </div>
+
+            <!-- نافذة السؤال المنبثقة -->
+            <div id="questionModal" class="question-modal" aria-hidden="true" role="dialog" aria-labelledby="qmTitle">
+              <div class="question-modal__dialog glass">
+                <div class="question-modal__head">
+                  <span class="qm-tag">سؤال تفاعلي</span>
+                  <span class="qm-time" id="qmTime"></span>
+                </div>
+                <h3 id="qmTitle" class="qm-title"></h3>
+                <div id="qmOptions" class="qm-options" role="radiogroup" aria-label="خيارات الإجابة"></div>
+                <div id="qmFeedback" class="qm-feedback" role="status" aria-live="polite"></div>
+                <div class="qm-actions">
+                  <button id="qmSubmit" class="primary-btn" disabled>تأكيد الإجابة</button>
+                  <button id="qmContinue" class="next-btn" hidden>تابع المشاهدة ▶</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="video-summary glass">
+            <h3>📊 ملخّص أدائك</h3>
+            <ul id="videoSummaryList" class="summary-list">
+              <li>لم تُجِب عن أي سؤال بعد.</li>
+            </ul>
+            <div class="badge-row">
+              <span class="badge badge--locked" id="badgeLogical">🎯 العقل المنطقي</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 5. المختبر الافتراضي ====================== -->
+    <section id="lab" class="section section--lab slide" aria-labelledby="labTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">05</span>
+          <h2 id="labTitle" class="section__title">المختبر الافتراضي</h2>
+          <p class="section__lead">تجربة "اختفاء لون ماء البروم" — اختبر الفرق بين الألكان والألكين.</p>
+        </header>
+
+        <div class="lab-stage glass">
+          <div class="lab-bench">
+            <div class="test-tube" data-tube="A">
+              <div class="test-tube__label">أنبوب A</div>
+              <div class="test-tube__liquid" id="tubeA"></div>
+              <div class="test-tube__cap"></div>
+            </div>
+
+            <div class="test-tube" data-tube="B">
+              <div class="test-tube__label">أنبوب B</div>
+              <div class="test-tube__liquid" id="tubeB"></div>
+              <div class="test-tube__cap"></div>
+            </div>
+          </div>
+
+          <div class="lab-controls">
+            <h3>اختر المتفاعل المضاف لكل أنبوب:</h3>
+            <div class="lab-row">
+              <span class="lab-row__name">أنبوب A:</span>
+              <button class="reagent-btn" data-tube="A" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
+              <button class="reagent-btn" data-tube="A" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
+            </div>
+            <div class="lab-row">
+              <span class="lab-row__name">أنبوب B:</span>
+              <button class="reagent-btn" data-tube="B" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
+              <button class="reagent-btn" data-tube="B" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
+            </div>
+
+            <div id="labFeedback" class="lab-feedback" role="status" aria-live="polite">
+              <p>💡 ابدأ بإضافة متفاعل لكل أنبوب ولاحظ التغير اللوني.</p>
+            </div>
+
+            <div class="lab-question" id="labQuestion" hidden>
+              <h4>سؤال استنتاجي</h4>
+              <p>ما الذي تستنتجه عن نوع الرابطة في كل مركّب؟</p>
+              <textarea id="labAnswer" rows="3" placeholder="اكتب استنتاجك هنا..."></textarea>
+              <button class="primary-btn" id="submitLabAnswer">حفظ الاستنتاج</button>
+              <div id="labAnswerFeedback" class="hint" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="games" type="button">انتقل للأنشطة التفاعلية ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 6. الأنشطة التلعيبية ====================== -->
+    <section id="games" class="section section--games slide" aria-labelledby="gamesTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">06</span>
+          <h2 id="gamesTitle" class="section__title">الأنشطة التفاعلية</h2>
+          <p class="section__lead">ثلاثة أنشطة مختلفة تختبر فهمك بأسلوب ممتع.</p>
+        </header>
+
+        <div class="games-tabs" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="dragdrop">🧩 سحب وإفلات</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="memory">🧠 لعبة الذاكرة</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="markovnikov">⚡ تحدّي ماركوفنيكوف</button>
+        </div>
+
+        <!-- اللعبة 1: Drag & Drop -->
+        <div class="game-panel active" id="game-dragdrop" role="tabpanel">
+          <div class="game-meta">
+            <span class="game-timer">⏱ <span id="ddTimer">60</span> ث</span>
+            <span class="game-score">⭐ <span id="ddScore">0</span> / 40</span>
+            <button class="restart-btn" id="ddRestart">إعادة البدء ↻</button>
+          </div>
+          <div class="dd-stage">
+            <div class="dd-column" id="ddReactants">
+              <h4>المتفاعلات</h4>
+              <!-- تُولَّد ديناميكياً -->
+            </div>
+            <div class="dd-column" id="ddProducts">
+              <h4>النواتج</h4>
+              <!-- تُولَّد ديناميكياً -->
+            </div>
+          </div>
+          <div id="ddFeedback" class="game-feedback" role="status" aria-live="polite"></div>
+          <div class="badge-row">
+            <span class="badge badge--locked" id="badgeLightning">⚡ Lightning Round</span>
+          </div>
+        </div>
+
+        <!-- اللعبة 2: Memory -->
+        <div class="game-panel" id="game-memory" role="tabpanel" hidden>
+          <div class="game-meta">
+            <span class="game-score">المباريات: <span id="memMatches">0</span> / 6</span>
+            <span class="game-score">المحاولات: <span id="memMoves">0</span></span>
+            <button class="restart-btn" id="memRestart">إعادة البدء ↻</button>
+          </div>
+          <div class="memory-grid" id="memoryGrid">
+            <!-- تُولَّد ديناميكياً -->
+          </div>
+          <div id="memFeedback" class="game-feedback" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- اللعبة 3: Markovnikov -->
+        <div class="game-panel" id="game-markovnikov" role="tabpanel" hidden>
+          <div class="game-meta">
+            <span class="game-score">المسألة: <span id="mkIndex">1</span> / 5</span>
+            <span class="game-score">⭐ <span id="mkStars">☆☆☆</span></span>
+            <button class="restart-btn" id="mkRestart">إعادة البدء ↻</button>
+          </div>
+          <div class="markov-stage" id="markovStage">
+            <!-- تُولَّد ديناميكياً -->
+          </div>
+          <div id="mkFeedback" class="game-feedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 7. الواقع المعزز (AR) ====================== -->
+    <section id="ar" class="section section--ar slide" aria-labelledby="arTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">07</span>
+          <h2 id="arTitle" class="section__title">تجربة الواقع المعزز</h2>
+          <p class="section__lead">دوّر الجزيء بنفسك ولاحظ هندسة الرابطة المزدوجة.</p>
+        </header>
+
+        <div class="ar-grid">
+          <div class="ar-card glass">
+            <h3>📱 امسح الرمز ليفتح Assemblr</h3>
+            <p>افتح كاميرا الجوال وامسح الرمز للانتقال إلى نموذج الإيثين ثلاثي الأبعاد.</p>
+            <div class="ar-qr">
+              <img alt="رمز QR لتطبيق Assemblr" loading="lazy"
+                   src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fstudio.assemblrworld.com%2Fdiscover%2Fethene&color=006d77&bgcolor=ffffff" />
+            </div>
+            <p class="hint">بديل: استخدم <strong>Merge Cube</strong> مع تطبيق CoSpaces لعرض آلية الإضافة الإلكتروفيلية.</p>
+          </div>
+
+          <div class="ar-card glass">
+            <h3>🧬 عرض ثلاثي الأبعاد عبر MolView</h3>
+            <div class="molview-tabs">
+              <button class="mol-tab active" data-smiles="C=C">الإيثين</button>
+              <button class="mol-tab" data-smiles="CC=C">البروبين</button>
+              <button class="mol-tab" data-smiles="BrCCBr">1،2-ثنائي بروميد الإيثان</button>
+            </div>
+            <div class="aspect-16-9">
+              <iframe id="molviewFrame"
+                      src="https://embed.molview.org/v1/?mode=balls&smiles=C%3DC&bg=white"
+                      title="عارض الجزيئات MolView"
+                      loading="lazy"></iframe>
+            </div>
+            <p class="hint">💡 اسحب الجزيء بالماوس لتدويره. لاحظ زاوية 120° حول الرابطة المزدوجة.</p>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="tutor" type="button">تحدّث مع المساعد الذكي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 8. المساعد الذكي ====================== -->
+    <section id="tutor" class="section section--tutor slide" aria-labelledby="tutorTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">08</span>
+          <h2 id="tutorTitle" class="section__title">المساعد الذكي</h2>
+          <p class="section__lead">معلّم كيمياء افتراضي يجيب أسئلتك ويوجّهك دون أن يعطيك الإجابة مباشرة.</p>
+        </header>
+
+        <div class="tutor-grid">
+          <div class="tutor-card glass">
+            <h3>أسئلة سريعة جاهزة</h3>
+            <div class="quick-prompts">
+              <button class="prompt-chip" data-prompt="اشرح لي قاعدة ماركوفنيكوف ببساطة">قاعدة ماركوفنيكوف</button>
+              <button class="prompt-chip" data-prompt="ما الفرق بين تفاعل الإضافة والاستبدال؟">إضافة vs استبدال</button>
+              <button class="prompt-chip" data-prompt="أعطني مثالاً صناعياً على هدرجة الألكينات">هدرجة صناعية</button>
+              <button class="prompt-chip" data-prompt="كيف تختبر وجود الرابطة المزدوجة معملياً؟">اختبار الرابطة</button>
+            </div>
+            <p class="hint">اضغط أي سؤال لإرساله مباشرةً، أو استخدم زر الدردشة العائم في الأسفل.</p>
+          </div>
+
+          <div class="tutor-card glass">
+            <h3>كيف يعمل؟</h3>
+            <ol class="tutor-steps">
+              <li>يلتزم بنطاق درس الألكينات وتفاعلاتها فقط.</li>
+              <li>لا يعطي الإجابة المباشرة، بل يوجّهك للوصول إليها بنفسك.</li>
+              <li>يربط الأمثلة بالسياق العُماني مثل صناعة البتروكيماويات في صحار.</li>
+              <li>يدعمك بأسلوب ودود ومحفِّز ويصحّح أخطاءك بلطف.</li>
+            </ol>
+            <p class="hint">💡 اضغط أيقونة الدردشة 🤖 في الأسفل لبدء المحادثة متى شئت.</p>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="quiz" type="button">انتقل للتقييم النهائي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 9. التقييم النهائي ====================== -->
+    <section id="quiz" class="section section--quiz slide" aria-labelledby="quizTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">09</span>
+          <h2 id="quizTitle" class="section__title">التقييم النهائي</h2>
+          <p class="section__lead">12 سؤالاً متنوّعاً · مدة 15 دقيقة · علامة النجاح 80%.</p>
+        </header>
+
+        <div class="quiz-wrapper">
+
+          <!-- شاشة البداية -->
+          <div id="quizIntro" class="glass quiz-intro">
+            <h3>قبل أن تبدأ</h3>
+            <ul class="quiz-info">
+              <li>📋 12 سؤالاً (اختيار من متعدد، صح/خطأ، إكمال، مقالي).</li>
+              <li>⏱ مدة الاختبار: 15 دقيقة (مؤقّت تنازلي).</li>
+              <li>🎯 يمكنك مراجعة إجاباتك قبل التسليم.</li>
+              <li>🔁 إعادة المحاولة متاحة بعد 24 ساعة.</li>
+              <li>🏆 80% فأعلى = شهادة إتقان.</li>
+            </ul>
+            <input type="text" id="studentName" placeholder="اكتب اسمك الكامل (يظهر على الشهادة)" autocomplete="name" />
+            <button class="cta-btn pulse" id="startQuizBtn">ابدأ الاختبار 🚀</button>
+            <p id="quizCooldown" class="hint" hidden></p>
+          </div>
+
+          <!-- واجهة الاختبار -->
+          <div id="quizArena" class="glass quiz-arena" hidden>
+            <div class="quiz-bar">
+              <div class="quiz-bar__progress">
+                <div id="quizProgressFill" class="quiz-bar__fill"></div>
+              </div>
+              <span class="quiz-bar__count">السؤال <span id="qNum">1</span> / <span id="qTotal">12</span></span>
+              <span class="quiz-bar__timer">⏱ <span id="qTimer">15:00</span></span>
+            </div>
+
+            <div id="quizBody" class="quiz-body"></div>
+
+            <div class="quiz-actions">
+              <button id="qPrev" class="next-btn">⟵ السابق</button>
+              <button id="qNext" class="primary-btn">التالي ⟶</button>
+              <button id="qReview" class="next-btn" hidden>📋 مراجعة</button>
+              <button id="qSubmit" class="cta-btn" hidden>✅ تسليم</button>
+            </div>
+          </div>
+
+          <!-- شاشة المراجعة -->
+          <div id="quizReview" class="glass quiz-review" hidden>
+            <h3>📋 مراجعة إجاباتك قبل التسليم</h3>
+            <div id="reviewList" class="review-list"></div>
+            <div class="quiz-actions">
+              <button id="reviewBack" class="next-btn">⟵ عودة للأسئلة</button>
+              <button id="reviewSubmit" class="cta-btn">تسليم نهائي ✅</button>
+            </div>
+          </div>
+
+          <!-- شاشة النتيجة -->
+          <div id="quizResult" class="glass quiz-result" hidden>
+            <h3 id="resultHeading">🎉 نتيجتك</h3>
+            <div class="result-score">
+              <div class="score-ring" id="scoreRing">
+                <span id="scorePercent">0%</span>
+              </div>
+              <div class="score-meta">
+                <p>الدرجة الخام: <strong id="scoreRaw">0 / 50</strong></p>
+                <p>الإجابات الصحيحة: <strong id="scoreCorrect">0</strong></p>
+                <p id="scoreVerdict" class="verdict"></p>
+              </div>
+            </div>
+            <div id="resultBreakdown" class="result-breakdown"></div>
+            <div class="quiz-actions">
+              <button id="resultRetry" class="next-btn">🔁 محاولة جديدة (بعد 24 ساعة)</button>
+              <button id="resultCert" class="cta-btn" hidden>🏆 احصل على شهادتك</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- نشاط تلعيب: Kahoot -->
+        <div class="kahoot-card glass">
+          <header class="kahoot-card__head">
+            <span class="kahoot-card__badge">🎮 نشاط تلعيبي مكمِّل</span>
+            <h3>تحدَّ نفسك على Kahoot!</h3>
+            <p>مسابقة سريعة لاختبار سرعة استدعائك للمفاهيم. ابدأ بالضغط على «Start» داخل الإطار.</p>
+          </header>
+          <div class="kahoot-frame">
+            <iframe
+              src="https://kahoot.it/challenge/0218923?challenge-id=5526b989-2fbc-4cca-acb6-714edeca8ee4_1777777108582&embed=true"
+              name="kahoot-embed"
+              title="Kahoot Challenge — الألكينات"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen
+              loading="lazy"></iframe>
+          </div>
+          <p class="hint">💡 يمكنك المشاركة من نفس الجهاز أو فتح الرابط على هاتفك ليكون أسرع.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 10. الشهادة الرقمية ====================== -->
+    <section id="certificate" class="section section--certificate slide" aria-labelledby="certTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">10</span>
+          <h2 id="certTitle" class="section__title">شهادة الإتقان</h2>
+          <p class="section__lead">يحصل عليها من اجتاز التقييم النهائي بنسبة 80% فأعلى.</p>
+        </header>
+
+        <div class="cert-controls">
+          <button class="primary-btn" id="downloadCertBtn">⬇ تحميل الشهادة PDF</button>
+          <button class="next-btn" id="printCertBtn">🖨 طباعة</button>
+        </div>
+
+        <div class="cert-frame">
+          <div id="certificateDoc" class="certificate" role="document" aria-label="شهادة إتقان درس الألكينات">
+            <div class="cert__corner cert__corner--tl"></div>
+            <div class="cert__corner cert__corner--tr"></div>
+            <div class="cert__corner cert__corner--bl"></div>
+            <div class="cert__corner cert__corner--br"></div>
+
+            <div class="cert__header">
+              <img class="cert__seal cert__seal--img"
+                   src="assets/images/school-logo.svg"
+                   alt="شعار مدرسة الإمام محمد بن عبدالله الخليلي" />
+              <p class="cert__authority">مدرسة الإمام محمد بن عبدالله الخليلي</p>
+              <p class="cert__authority cert__authority--small">Imam Muhammad bin Abdullah Al-Khalili School</p>
+            </div>
+
+            <h2 class="cert__title">شهادة إتقان</h2>
+            <p class="cert__sub">Certificate of Mastery</p>
+
+            <p class="cert__body">
+              يشهد بأن الطالب/ة <span class="cert__name" id="cert-name">ـــــــــــــــــــ</span>
+              قد أتقن/ت درس
+              <strong>«الألكينات وتفاعلاتها»</strong>
+              من مقرر الكيمياء للصف الحادي عشر بنسبة
+              <span class="cert__score" id="cert-score">—%</span>.
+            </p>
+
+            <div class="cert__row">
+              <div class="cert__cell">
+                <span class="cert__label">التاريخ الميلادي</span>
+                <span id="cert-date-g" class="cert__val">—</span>
+              </div>
+              <div class="cert__cell">
+                <span class="cert__label">التاريخ الهجري</span>
+                <span id="cert-date-h" class="cert__val">—</span>
+              </div>
+              <div class="cert__cell">
+                <span class="cert__label">رقم تسلسلي</span>
+                <span id="cert-serial" class="cert__val">—</span>
+              </div>
+            </div>
+
+            <div class="cert__footer">
+              <div class="cert__qr">
+                <img id="cert-qr" alt="رمز QR للتحقق" />
+                <span>للتحقق من الشهادة</span>
+              </div>
+              <div class="cert__signature">
+                <span class="cert__sig-line"></span>
+                <span>توقيع المعلّم الافتراضي</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== لوحة التقدّم ====================== -->
+    <section id="dashboard" class="section section--dashboard slide" aria-labelledby="dashTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <h2 id="dashTitle" class="section__title">📊 لوحة تتبّع التقدّم</h2>
+        </header>
+
+        <div class="dash-grid">
+          <div class="dash-card glass">
+            <h3>إكمال الأقسام</h3>
+            <div class="ring-grid" id="sectionRings"></div>
+          </div>
+
+          <div class="dash-card glass">
+            <h3>النقاط الإجمالية</h3>
+            <p class="big-num" id="totalPoints">0</p>
+            <p class="hint">من إجمالي 100 نقطة عبر النشاطات.</p>
+          </div>
+
+          <div class="dash-card glass">
+            <h3>الشارات المكتسبة</h3>
+            <div class="badge-grid">
+              <span class="badge badge--locked" data-badge="expert">🥇 خبير الألكينات</span>
+              <span class="badge badge--locked" data-badge="lightning">⚡ البرق</span>
+              <span class="badge badge--locked" data-badge="logical">🎯 العقل المنطقي</span>
+              <span class="badge badge--locked" data-badge="scientist">🧪 العالم الصغير</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- /.slides-track -->
+  </main>
+
+  <!-- ====================== شريط التحكّم بين الشرائح ====================== -->
+  <nav class="slide-controls" id="slideControls" aria-label="التنقل بين الشرائح">
+    <button id="prevSlideBtn" class="slide-btn" type="button" aria-label="الشريحة السابقة">
+      <span aria-hidden="true">⟶</span> السابق
+    </button>
+
+    <div class="slide-dots" id="slideDots" role="tablist" aria-label="انتقل إلى شريحة"></div>
+
+    <span class="slide-counter">
+      الشريحة <strong id="slideCurrent">1</strong> / <span id="slideTotal">11</span>
+    </span>
+
+    <button id="nextSlideBtn" class="slide-btn slide-btn--primary" type="button" aria-label="الشريحة التالية">
+      التالي <span aria-hidden="true">⟵</span>
+    </button>
+  </nav>
+
+  <!-- ====================== المساعد الذكي العائم ====================== -->
+  <button id="chatFab" class="chat-fab" aria-label="فتح المساعد الذكي" aria-expanded="false">
+    <span aria-hidden="true">🤖</span>
+  </button>
+
+  <aside id="chatPanel" class="chat-panel glass" aria-hidden="true" aria-label="نافذة المساعد الذكي">
+    <header class="chat-head">
+      <span>🤖 معلّم الكيمياء الذكي</span>
+      <button id="chatClose" class="icon-btn" aria-label="إغلاق">✕</button>
+    </header>
+    <div id="chatLog" class="chat-log" role="log" aria-live="polite"></div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="اسأل عن الألكينات..." autocomplete="off" required />
+      <button type="submit" class="primary-btn" aria-label="إرسال">إرسال</button>
+    </form>
+    <p class="chat-foot">مدعوم بالذكاء الاصطناعي عبر Backend آمن.</p>
+  </aside>
+
+  <!-- ====================== مودال دليل الاستخدام ====================== -->
+  <div id="guideModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="guideTitle">
+    <div class="modal__dialog modal__dialog--wide glass">
+      <header class="guide-head">
+        <h3 id="guideTitle">📖 دليل الاستخدام السريع</h3>
+        <button class="icon-btn" id="guideClose" aria-label="إغلاق">✕</button>
+      </header>
+
+      <div class="guide-body">
+        <div class="guide-step">
+          <span class="guide-step__num">1</span>
+          <div>
+            <h4>تنقَّل بين الشرائح</h4>
+            <p>استخدم زرَّي <kbd>السابق</kbd> و<kbd>التالي</kbd> أسفل الصفحة، أو مفاتيح الأسهم <kbd>←</kbd> <kbd>→</kbd> في لوحة المفاتيح، أو شريط التنقل الأعلى للقفز إلى أي قسم.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <span class="guide-step__num">2</span>
+          <div>
+            <h4>شاهد الفيديو وأجِب عن الأسئلة</h4>
+            <p>الفيديو يتوقّف تلقائياً عند 5 توقيتات لطرح أسئلة. الإجابة الخاطئة تُعيد الفيديو 15 ثانية للوراء — لا تخف من المحاولة.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <span class="guide-step__num">3</span>
+          <div>
+            <h4>جرّب المختبر الافتراضي</h4>
+            <p>اختر متفاعلاً لكل من الأنبوبين A و B وراقب التغير اللوني. بعد التجربة، اكتب استنتاجك ليُقيّمه <strong>المعلّم الذكي</strong> ويُعطيك تغذية راجعة.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <span class="guide-step__num">4</span>
+          <div>
+            <h4>العب الأنشطة الثلاث</h4>
+            <p>السحب والإفلات لمطابقة المتفاعلات بنواتجها، لعبة الذاكرة لربط الصيغ بالأسماء، وتحدّي ماركوفنيكوف للتنبؤ بالنواتج الرئيسية.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <span class="guide-step__num">5</span>
+          <div>
+            <h4>اسأل المعلّم الذكي 🤖</h4>
+            <p>زرّ الدردشة في أسفل اليسار يفتح محادثة مع معلّمك الافتراضي. اسأله أي سؤال عن الألكينات وسيرشدك دون أن يعطيك الإجابة مباشرة.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <span class="guide-step__num">6</span>
+          <div>
+            <h4>أكمل التقييم النهائي</h4>
+            <p>12 سؤالاً متنوّعاً + تحدّي Kahoot تلعيبي. اجتز 80% فأعلى لتحصل على شهادة الإتقان قابلة للتنزيل بصيغة PDF.</p>
+          </div>
+        </div>
+
+        <div class="guide-tip">
+          <strong>💡 ملاحظات سريعة:</strong>
+          <ul>
+            <li>تقدّمك يُحفظ تلقائياً في متصفّحك (يمكنك المتابعة لاحقاً).</li>
+            <li>زرّ <span class="kbd-inline">A+</span> يُكبّر حجم الخط، وزرّ <span class="kbd-inline">🌙</span> يُفعّل الوضع الداكن.</li>
+            <li>إن أردت البدء من جديد، استخدم زرّ «إعادة تعيين تقدّمي» في التذييل.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal__actions">
+        <button class="primary-btn" id="guideStart">فهمت — لنبدأ! 🚀</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== التذييل ====================== -->
+  <footer class="site-foot">
+    <div class="site-foot__inner">
+      <div class="site-foot__brand">
+        <img src="assets/images/school-logo.svg" alt="شعار المدرسة" class="site-foot__logo" />
+        <div>
+          <p class="site-foot__title">مدرسة الإمام محمد بن عبدالله الخليلي</p>
+          <p class="site-foot__sub">© 2026 درس تفاعلي · الكيمياء 9-2 · سلطنة عُمان</p>
+        </div>
+      </div>
+      <button id="resetProgressBtn" class="link-btn">🔄 إعادة تعيين تقدّمي</button>
+    </div>
+  </footer>
+
+  <!-- ====================== السكربتات ====================== -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="js/quiz-engine.js" defer></script>
+  <script src="js/video-questions.js" defer></script>
+  <script src="js/certificate.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

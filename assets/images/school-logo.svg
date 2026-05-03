@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="شعار مدرسة الإمام محمد بن عبدالله الخليلي">
+  <defs>
+    <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4af6a"/>
+      <stop offset="1" stop-color="#b58a4a"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a9d8f"/>
+      <stop offset="1" stop-color="#1d8276"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ============== الأيقونات التعليمية المحيطة ============== -->
+  <g fill="none" stroke="#d4af6a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <!-- ذرة -->
+    <ellipse cx="120" cy="155" rx="38" ry="14"/>
+    <ellipse cx="120" cy="155" rx="38" ry="14" transform="rotate(60 120 155)"/>
+    <ellipse cx="120" cy="155" rx="38" ry="14" transform="rotate(-60 120 155)"/>
+    <circle cx="120" cy="155" r="5" fill="#d4af6a"/>
+    <!-- تروس -->
+    <circle cx="220" cy="120" r="22"/>
+    <circle cx="220" cy="120" r="8" fill="#d4af6a"/>
+    <!-- كأس -->
+    <path d="M 290 95 H 330 V 130 Q 310 145 290 130 Z"/>
+    <line x1="305" y1="145" x2="315" y2="145"/>
+    <line x1="300" y1="155" x2="320" y2="155"/>
+    <!-- كوكب -->
+    <circle cx="395" cy="115" r="20"/>
+    <ellipse cx="395" cy="115" rx="32" ry="8"/>
+    <!-- جزيء -->
+    <circle cx="475" cy="135" r="6" fill="#d4af6a"/>
+    <circle cx="500" cy="155" r="6" fill="#d4af6a"/>
+    <circle cx="525" cy="135" r="6" fill="#d4af6a"/>
+    <line x1="475" y1="135" x2="500" y2="155"/>
+    <line x1="500" y1="155" x2="525" y2="135"/>
+    <!-- قارورة -->
+    <path d="M 90 240 V 215 H 110 V 240 L 130 280 H 70 Z"/>
+    <!-- مصباح/لمبة -->
+    <path d="M 510 230 a 18 18 0 1 1 28 14 L 528 254 H 522 L 512 244 a 18 18 0 0 1 -2 -14 Z"/>
+    <line x1="520" y1="262" x2="530" y2="262"/>
+    <!-- مسطرة -->
+    <rect x="450" y="195" width="60" height="14" rx="2" transform="rotate(-25 480 202)"/>
+    <!-- تفاحة -->
+    <path d="M 65 310 a 14 14 0 1 1 26 0 q 0 18 -13 22 q -13 -4 -13 -22 Z"/>
+    <line x1="78" y1="296" x2="78" y2="288"/>
+  </g>
+
+  <!-- ============== الكتاب المفتوح في الأسفل ============== -->
+  <path d="M 60 470 Q 300 410 540 470 L 540 510 Q 300 450 60 510 Z" fill="url(#page)"/>
+  <path d="M 60 510 Q 300 450 540 510 L 540 525 Q 300 465 60 525 Z" fill="#1a6f64" opacity="0.7"/>
+
+  <!-- ============== المبنى ============== -->
+  <!-- القاعدة -->
+  <rect x="135" y="320" width="330" height="160" fill="url(#bldg)" rx="2"/>
+  <!-- الواجهة العلوية -->
+  <path d="M 135 320 L 165 270 L 435 270 L 465 320 Z" fill="url(#bldg)"/>
+  <!-- لافتة -->
+  <rect x="200" y="285" width="200" height="22" fill="#fff" stroke="#b58a4a" stroke-width="2"/>
+  <!-- البوابة -->
+  <rect x="270" y="380" width="60" height="100" fill="#fff"/>
+  <g stroke="#b58a4a" stroke-width="3">
+    <line x1="280" y1="380" x2="280" y2="480"/>
+    <line x1="290" y1="380" x2="290" y2="480"/>
+    <line x1="300" y1="380" x2="300" y2="480"/>
+    <line x1="310" y1="380" x2="310" y2="480"/>
+    <line x1="320" y1="380" x2="320" y2="480"/>
+    <line x1="270" y1="400" x2="330" y2="400"/>
+    <line x1="270" y1="430" x2="330" y2="430"/>
+    <line x1="270" y1="460" x2="330" y2="460"/>
+  </g>
+  <!-- شبابيك يسار -->
+  <rect x="160" y="350" width="32" height="40" fill="#fff"/>
+  <rect x="160" y="410" width="32" height="40" fill="#fff"/>
+  <rect x="200" y="410" width="32" height="40" fill="#fff"/>
+  <!-- شبابيك يمين -->
+  <rect x="368" y="350" width="32" height="40" fill="#fff"/>
+  <rect x="408" y="350" width="32" height="40" fill="#fff"/>
+  <rect x="368" y="410" width="32" height="40" fill="#fff"/>
+  <rect x="408" y="410" width="32" height="40" fill="#fff"/>
+
+  <!-- ============== سارية العَلم ============== -->
+  <line x1="300" y1="270" x2="300" y2="190" stroke="#1d3557" stroke-width="3"/>
+  <!-- علم عُمان مبسّط -->
+  <rect x="300" y="190" width="48" height="32" fill="#fff"/>
+  <rect x="300" y="190" width="14" height="32" fill="#c8102e"/>
+  <rect x="300" y="190" width="48" height="11" fill="#c8102e"/>
+  <rect x="300" y="211" width="48" height="11" fill="#3b9c3b"/>
+
+  <!-- ============== اسم المدرسة ============== -->
+  <text x="200" y="555" text-anchor="middle" font-family="Cairo, Tajawal, sans-serif" font-size="24" font-weight="700" fill="#b58a4a">مَدْرَسَةُ</text>
+  <text x="400" y="555" text-anchor="middle" font-family="Cairo, Tajawal, sans-serif" font-size="24" font-weight="700" fill="#b58a4a">الإمَامُ</text>
+  <text x="300" y="588" text-anchor="middle" font-family="Cairo, Tajawal, sans-serif" font-size="22" font-weight="800" fill="#b58a4a">محمَّد بن عبد الله الخَلِيلِي</text>
+</svg>
