@@ -154,23 +154,31 @@ a:hover, a:focus { text-decoration: underline; }
 }
 .drawer-backdrop.is-open { opacity: 1; pointer-events: auto; }
 
-/* القائمة نفسها */
+/* القائمة نفسها — مرتكزة على الحافة اليمنى دائماً */
 .drawer {
   position: fixed;
   top: 0; bottom: 0;
-  inset-inline-end: 0;            /* RTL: تنفتح من اليمين */
+  right: 0;                       /* الحافة اليمنى مباشرة */
   width: var(--drawer-w, 300px);
   max-width: 88vw;
   background: var(--surface);
   box-shadow: -10px 0 40px rgba(0, 0, 0, 0.18);
   display: flex; flex-direction: column;
-  transform: translateX(100%);    /* مخفية إلى اليمين خارج الشاشة */
-  transition: transform 360ms cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateX(100%);    /* مخفية خارج الشاشة على اليمين */
+  visibility: hidden;
+  transition:
+    transform 360ms cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0s linear 360ms;   /* تأخير الإخفاء حتى يكتمل الانزلاق */
   z-index: 108;
   overflow-y: auto;
 }
-[dir="rtl"] .drawer { transform: translateX(100%); }
-.drawer.is-open { transform: translateX(0); }
+.drawer.is-open {
+  transform: translateX(0);
+  visibility: visible;
+  transition:
+    transform 360ms cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0s linear 0s;      /* الإظهار فوراً قبل الانزلاق */
+}
 
 .drawer__head {
   display: flex; align-items: center; justify-content: space-between;
