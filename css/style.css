@@ -650,10 +650,41 @@ body {
 .flip-card h3 { margin: 0 0 8px; font-size: 1.2rem; color: var(--lvl); }
 .flip-card__back h4 { margin: 0 0 8px; }
 
-/* ---------- 10. الفيديو التفاعلي ---------- */
-.video-wrapper { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; }
-@media (max-width: 900px) { .video-wrapper { grid-template-columns: 1fr; } }
-.video-stage { background: #000; border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-lg); }
+/* ---------- 10. الفيديو التفاعلي — يأخذ ~90% من الشريحة ---------- */
+#video.section { padding: 14px 24px; }
+@media (max-width: 768px) { #video.section { padding: 10px 12px; } }
+#video .section__inner { max-width: 100%; }
+#video .section__num { display: none; }
+#video .section__header { margin-bottom: 10px; }
+#video .section__title { font-size: clamp(1.1rem, 2.2vw, 1.5rem); margin: 0; }
+#video .section__lead { font-size: 0.85rem; margin-top: 4px; max-width: none; }
+
+.video-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.video-stage {
+  background: #000;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+/* داخل قسم الفيديو فقط: نُلغي تقنية padding-bottom ونعتمد aspect-ratio مع حدّ أقصى للارتفاع */
+#video .aspect-16-9 {
+  width: 100%;
+  height: auto;
+  padding-bottom: 0;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100vh - 220px);
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
 .video-controls {
   display: flex; align-items: center; gap: 12px;
   padding: 10px 14px;
@@ -738,15 +769,30 @@ body {
 
 @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
-.video-summary { padding: 22px; }
-.video-summary h3 { margin: 0 0 14px; color: var(--primary-color); }
-.summary-list { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; }
+/* ملخّص أداء الطالب — صفّ أفقي مدمج تحت الفيديو */
+.video-summary {
+  padding: 10px 16px;
+  display: flex; align-items: center; gap: 12px;
+  flex-wrap: wrap;
+}
+.video-summary h3 {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+.summary-list {
+  list-style: none; padding: 0; margin: 0;
+  flex: 1;
+  display: flex; flex-wrap: wrap; gap: 6px;
+}
 .summary-list li {
-  padding: 10px 14px;
+  padding: 5px 10px;
   background: var(--bg-soft);
-  border-radius: var(--radius-md);
-  display: flex; align-items: center; gap: 8px;
-  font-size: 0.92rem;
+  border-radius: var(--radius-pill);
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.78rem;
+  flex: 0 1 auto;
 }
 .summary-list li.correct { background: rgba(42, 157, 143, 0.15); color: var(--success-color); }
 .summary-list li.wrong { background: rgba(230, 57, 70, 0.12); color: var(--error-color); }
