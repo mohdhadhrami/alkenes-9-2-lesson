@@ -51,14 +51,18 @@
       <a href="#hero" data-section="hero"><span class="drawer__nav-num">01</span><span class="drawer__nav-label">🏠 الرئيسية</span></a>
       <a href="#avatar" data-section="avatar"><span class="drawer__nav-num">02</span><span class="drawer__nav-label">👨‍🏫 المعلّم</span></a>
       <a href="#objectives" data-section="objectives"><span class="drawer__nav-num">03</span><span class="drawer__nav-label">🎯 الأهداف</span></a>
-      <a href="#video" data-section="video"><span class="drawer__nav-num">04</span><span class="drawer__nav-label">📺 الفيديو</span></a>
-      <a href="#lab" data-section="lab"><span class="drawer__nav-num">05</span><span class="drawer__nav-label">⚛️ المختبر</span></a>
-      <a href="#games" data-section="games"><span class="drawer__nav-num">06</span><span class="drawer__nav-label">🎮 الأنشطة</span></a>
-      <a href="#ar" data-section="ar"><span class="drawer__nav-num">07</span><span class="drawer__nav-label">🥽 الواقع المعزز</span></a>
-      <a href="#tutor" data-section="tutor"><span class="drawer__nav-num">08</span><span class="drawer__nav-label">🤖 المساعد</span></a>
-      <a href="#quiz" data-section="quiz"><span class="drawer__nav-num">09</span><span class="drawer__nav-label">📝 التقييم</span></a>
-      <a href="#certificate" data-section="certificate"><span class="drawer__nav-num">10</span><span class="drawer__nav-label">🏆 الشهادة</span></a>
-      <a href="#dashboard" data-section="dashboard"><span class="drawer__nav-num">11</span><span class="drawer__nav-label">📊 لوحة التقدّم</span></a>
+      <a href="#lesson1" data-section="lesson1"><span class="drawer__nav-num">04</span><span class="drawer__nav-label">📗 الحصة 1 — التحضير</span></a>
+      <a href="#lesson2" data-section="lesson2"><span class="drawer__nav-num">05</span><span class="drawer__nav-label">📙 الحصة 2 — الإضافة وماركوفنيكوف</span></a>
+      <a href="#lesson3" data-section="lesson3"><span class="drawer__nav-num">06</span><span class="drawer__nav-label">📕 الحصة 3 — الآلية الإلكتروفيلية</span></a>
+      <a href="#lesson4" data-section="lesson4"><span class="drawer__nav-num">07</span><span class="drawer__nav-label">📒 الحصة 4 — الكاتيون الكربوني</span></a>
+      <a href="#video" data-section="video"><span class="drawer__nav-num">08</span><span class="drawer__nav-label">📺 الفيديو</span></a>
+      <a href="#lab" data-section="lab"><span class="drawer__nav-num">09</span><span class="drawer__nav-label">⚛️ المختبر</span></a>
+      <a href="#games" data-section="games"><span class="drawer__nav-num">10</span><span class="drawer__nav-label">🎮 الأنشطة</span></a>
+      <a href="#ar" data-section="ar"><span class="drawer__nav-num">11</span><span class="drawer__nav-label">🥽 الواقع المعزز</span></a>
+      <a href="#tutor" data-section="tutor"><span class="drawer__nav-num">12</span><span class="drawer__nav-label">🤖 المساعد</span></a>
+      <a href="#quiz" data-section="quiz"><span class="drawer__nav-num">13</span><span class="drawer__nav-label">📝 التقييم</span></a>
+      <a href="#certificate" data-section="certificate"><span class="drawer__nav-num">14</span><span class="drawer__nav-label">🏆 الشهادة</span></a>
+      <a href="#dashboard" data-section="dashboard"><span class="drawer__nav-num">15</span><span class="drawer__nav-label">📊 لوحة التقدّم</span></a>
     </nav>
 
     <div class="drawer__tools">
@@ -234,16 +238,947 @@
         </div>
 
         <div class="section__cta">
-          <button class="next-btn" data-next="video" type="button">انتقل للفيديو التفاعلي ↓</button>
+          <button class="next-btn" data-next="lesson1" type="button">ابدأ الحصة الأولى ↓</button>
         </div>
       </div>
     </section>
 
-    <!-- ====================== 4. الفيديو التفاعلي ====================== -->
+    <!-- ====================== 4. الحصة الأولى — التحضير ====================== -->
+    <section id="lesson1" class="section section--lesson slide" aria-labelledby="lesson1Title">
+      <div class="section__inner lesson__inner">
+        <header class="section__header lesson__header">
+          <span class="section__num">04</span>
+          <h2 id="lesson1Title" class="section__title">📗 الحصة 1 — الربط بالدرس السابق وطرق تحضير الألكينات</h2>
+          <div class="lesson__time" aria-label="توزيع الزمن">
+            <span class="lesson__chip">⏱ 35 دقيقة</span>
+            <span class="lesson__chip">المقارنة 10 د</span>
+            <span class="lesson__chip">طرق التحضير 18 د</span>
+            <span class="lesson__chip">تدريب 7 د</span>
+          </div>
+        </header>
+
+        <div class="lesson-tabs" role="tablist" aria-label="أجزاء الحصة الأولى">
+          <button class="ltab active" role="tab" aria-selected="true" data-target="L1-p1">1) جسر المعرفة</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L1-p2">2) طرق التحضير</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L1-p3">3) تدريب ص127</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L1-p4">✔ تقييم سريع</button>
+        </div>
+
+        <div class="lesson-panels">
+          <!-- الجزء 1: المقارنة -->
+          <div class="lpanel active" id="L1-p1" role="tabpanel">
+            <div class="card-row two">
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#118ab2">
+                    <span class="flip-card__icon">🟦</span>
+                    <h3>الألكانات (9-1)</h3>
+                    <p>اضغط لرؤية الخصائص</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#118ab2">
+                    <h4>أهم خصائص الألكانات</h4>
+                    <ul class="ul-tight">
+                      <li>الصيغة العامة: <strong>CₙH₂ₙ₊₂</strong></li>
+                      <li>روابط <strong>أحادية</strong> فقط · تهجين sp³</li>
+                      <li><strong>مشبعة</strong> · نشاط منخفض</li>
+                      <li>تفاعل <strong>استبدال</strong> ضوئي مع X₂</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#2a9d8f">
+                    <span class="flip-card__icon">🟢</span>
+                    <h3>الألكينات (9-2)</h3>
+                    <p>اضغط لرؤية الخصائص</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#2a9d8f">
+                    <h4>أهم خصائص الألكينات</h4>
+                    <ul class="ul-tight">
+                      <li>الصيغة العامة: <strong>CₙH₂ₙ</strong></li>
+                      <li>تحوي رابطة <strong>C=C</strong> · تهجين sp²</li>
+                      <li><strong>غير مشبعة</strong> · نشاط مرتفع</li>
+                      <li>تفاعل <strong>إضافة</strong> · يُزيل لون Br₂(aq)</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="cmp-table" data-cmp="alkanes-vs-alkenes">
+              <div class="cmp-table__head">
+                <span>وجه المقارنة</span>
+                <span>الألكانات</span>
+                <span>الألكينات</span>
+              </div>
+              <div class="cmp-row" data-row="1">
+                <span class="cmp-key">الصيغة العامة</span>
+                <span class="formula">CₙH₂ₙ₊₂</span>
+                <span class="formula">CₙH₂ₙ</span>
+              </div>
+              <div class="cmp-row" data-row="2">
+                <span class="cmp-key">نوع الرابطة</span>
+                <span>تساهمية أحادية فقط</span>
+                <span>تحتوي على <strong>C=C</strong></span>
+              </div>
+              <div class="cmp-row" data-row="3">
+                <span class="cmp-key">التهجين</span>
+                <span>sp³</span>
+                <span>sp²</span>
+              </div>
+              <div class="cmp-row" data-row="4">
+                <span class="cmp-key">التشبع</span>
+                <span>مشبع (Saturated)</span>
+                <span>غير مشبع (Unsaturated)</span>
+              </div>
+              <div class="cmp-row" data-row="5">
+                <span class="cmp-key">النشاط مع Br₂(aq)</span>
+                <span>لا يتفاعل (اللون يبقى)</span>
+                <span>يتفاعل (اللون يختفي)</span>
+              </div>
+              <div class="cmp-row" data-row="6">
+                <span class="cmp-key">نوع التفاعل الرئيسي</span>
+                <span>استبدال (UV/Δ)</span>
+                <span>إضافة</span>
+              </div>
+              <div class="cmp-table__nav">
+                <button class="next-btn small" data-cmp-prev>السابق</button>
+                <span class="cmp-counter"><span data-cmp-current>1</span> / 6</span>
+                <button class="next-btn small primary" data-cmp-next>التالي ◄</button>
+              </div>
+            </div>
+
+            <div class="mcq-block" data-mcq="L1-mcq1">
+              <h4>💡 سؤال تفاعلي</h4>
+              <p class="mcq-q">لماذا يُعدّ البنزين (C₆H₆) غير مشبع رغم احتوائه على نسبة هيدروجين أعلى من الألكين المقابل؟</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">لأنه يحتوي على روابط مزدوجة</button>
+                <button class="option-btn" data-i="1">لأنه حلقي</button>
+                <button class="option-btn" data-i="2">لأنه لا يحتوي على هيدروجين كافٍ</button>
+                <button class="option-btn" data-i="3" data-correct>الخيار 1 و 2 معاً</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ ممتاز! تعريف عدم التشبع هو وجود الرابطة المزدوجة، وليس نسبة الهيدروجين فحسب." data-fb-wrong="❌ فكّر في أن وجود الرابطة المزدوجة هو تعريف عدم التشبع، وليس نسبة الهيدروجين فقط."></div>
+            </div>
+          </div>
+
+          <!-- الجزء 2: طرق التحضير -->
+          <div class="lpanel" id="L1-p2" role="tabpanel" hidden>
+            <div class="flowchart">
+              <div class="fc-top">مصادر الألكينات</div>
+              <div class="fc-branches">
+                <div class="fc-branch"><span class="fc-icon">🔥</span><strong>تكسير</strong><span>الألكانات الطويلة</span></div>
+                <div class="fc-branch"><span class="fc-icon">⚗️</span><strong>حذف HX</strong><span>الهالوجينوألكانات</span></div>
+                <div class="fc-branch"><span class="fc-icon">💧</span><strong>نزع ماء</strong><span>الكحولات</span></div>
+              </div>
+            </div>
+
+            <div class="method-card" data-method="cracking">
+              <header><span class="method-num">١</span><h4>التكسير (Cracking)</h4><span class="method-time">6 د</span></header>
+              <p>درجة الحرارة العالية تكسر روابط C–C في الألكانات الطويلة، فينتج ألكان أقصر + ألكين. الحفّاز: <code>Al₂O₃</code>.</p>
+              <pre class="rxn">C₁₀H₂₂  ──Al₂O₃, Δ──►  C₆H₁₄  +  C₄H₈
+ديكان                هكسان       بيوتين</pre>
+              <pre class="rxn rxn--alt">C₈H₁₈  ──Al₂O₃──►  CH₂=CHCH₂CH₃  +  C₄H₁₀
+أوكتان              بيوت-1-ين       بيوتان</pre>
+            </div>
+
+            <div class="method-card" data-method="dehydrohal">
+              <header><span class="method-num">٢</span><h4>حذف هاليد الهيدروجين (Dehydrohalogenation)</h4><span class="method-time">6 د</span></header>
+              <p>الكاشف: <code>NaOH</code> مذاب في الإيثانول، الظروف: <strong>Reflux</strong> · الآلية: حذف HX.</p>
+              <pre class="rxn">CH₃CH₂Br  +  NaOH(eth)  ──Δ──►  CH₂=CH₂  +  NaBr  +  H₂O
+بروموإيثان                          إيثين</pre>
+              <pre class="rxn rxn--alt">CH₃CHBrCH₃  +  NaOH(eth)  ──Δ──►  CH₃CH=CH₂  +  NaBr  +  H₂O
+2-بروموبروبان                       بروب-1-ين</pre>
+              <div class="callout callout--warn">⚠️ <strong>ملاحظة:</strong> هذا تفاعل <strong>إزالة (Elimination)</strong> — تُحذَف H من ذرة كربون مجاورة + X من ذرة الكربون الحاملة للهالوجين، فتتكوّن الرابطة المزدوجة.</div>
+            </div>
+
+            <div class="method-card" data-method="dehydration">
+              <header><span class="method-num">٣</span><h4>نزع الماء من الكحولات (Dehydration)</h4><span class="method-time">6 د</span></header>
+              <p>الكاشف: <code>H₂SO₄</code> مركّز أو <code>Al₂O₃</code> · حرارة عالية ≈ 170°C.</p>
+              <pre class="rxn">CH₃CH₂OH  ──H₂SO₄/170°C──►  CH₂=CH₂  +  H₂O
+إيثانول                       إيثين</pre>
+              <pre class="rxn rxn--alt">CH₃CH(OH)CH₃  ──H₂SO₄──►  CH₃CH=CH₂  +  H₂O
+بروبان-2-ول                  بروب-1-ين</pre>
+            </div>
+
+            <div class="callout callout--gold">
+              <strong>🔑 نقطة جوهرية</strong>
+              <p>الطريقتان <strong>2</strong> و<strong>3</strong> هما تفاعلا <em>حذف</em> (Elimination). عند <strong>عكس</strong> الاتجاه نحصل على <strong>تفاعلات إضافة</strong> — وهذا موضوع الحصة القادمة!</p>
+            </div>
+          </div>
+
+          <!-- الجزء 3: تدريب ص127 -->
+          <div class="lpanel" id="L1-p3" role="tabpanel" hidden>
+            <h4>📝 السؤال 4 — صفحة 127</h4>
+            <p>اكتب معادلات كيميائية موزونة لإنتاج الألكينات التالية مستخدماً الطريقة المشار إليها:</p>
+
+            <div class="practice-q">
+              <p><strong>(أ)</strong> إنتاج بيوت-1-ين بواسطة التكسير من <code>C₁₀H₂₂</code>.</p>
+              <textarea rows="2" class="practice-input" placeholder="اكتب معادلتك هنا..."></textarea>
+            </div>
+            <div class="practice-q">
+              <p><strong>(ب)</strong> إنتاج البروبين من هالوجينوألكان مناسب.</p>
+              <textarea rows="2" class="practice-input" placeholder="اكتب المادة الأولية والمعادلة..."></textarea>
+            </div>
+            <div class="practice-q">
+              <p><strong>(ج)</strong> إنتاج إيثين من كحول مناسب.</p>
+              <textarea rows="2" class="practice-input" placeholder="اكتب المادة الأولية والمعادلة..."></textarea>
+            </div>
+
+            <details class="answer-toggle">
+              <summary>عرض نموذج الإجابة 👁</summary>
+              <div class="answer-body">
+                <pre class="rxn">(أ) C₁₀H₂₂  ──Al₂O₃/Δ──►  CH₂=CHCH₂CH₃  +  C₆H₁₄
+                              بيوت-1-ين         هكسان</pre>
+                <pre class="rxn">(ب) CH₃CHBrCH₃ + NaOH(eth) ──Δ──► CH₃CH=CH₂ + NaBr + H₂O
+                                                  البروبين</pre>
+                <pre class="rxn">(ج) CH₃CH₂OH ──H₂SO₄/170°C──► CH₂=CH₂ + H₂O
+                                                إيثين</pre>
+              </div>
+            </details>
+          </div>
+
+          <!-- الجزء 4: تقييم سريع -->
+          <div class="lpanel" id="L1-p4" role="tabpanel" hidden>
+            <h4>🎯 اختبر نفسك (3 أسئلة · 3 دقائق)</h4>
+
+            <div class="mcq-block" data-mcq="L1-quiz1">
+              <p class="mcq-q">1) ما الفرق الجوهري في التهجين بين C في الألكان وC في الألكين؟</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">sp³ في كليهما</button>
+                <button class="option-btn" data-i="1" data-correct>sp³ في الألكان · sp² في الألكين</button>
+                <button class="option-btn" data-i="2">sp² في كليهما</button>
+                <button class="option-btn" data-i="3">sp في الألكين</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ صحيح — الرابطة المزدوجة تتطلب التهجين sp²." data-fb-wrong="❌ تذكّر أن وجود الرابطة المزدوجة يستلزم تهجيناً مختلفاً."></div>
+            </div>
+
+            <div class="mcq-block" data-mcq="L1-quiz2">
+              <p class="mcq-q">2) أيٌّ من التفاعلات التالية يُنتج ألكيناً؟</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">أكسدة ألكان</button>
+                <button class="option-btn" data-i="1" data-correct>نزع ماء من كحول</button>
+                <button class="option-btn" data-i="2">إضافة هالوجين لألكان</button>
+                <button class="option-btn" data-i="3">احتراق ألكان</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ ممتاز — هي إحدى طرق التحضير الثلاث." data-fb-wrong="❌ راجع الطرق الثلاث في الجزء الثاني."></div>
+            </div>
+
+            <div class="fill-block" data-fill="L1-quiz3">
+              <p class="mcq-q">3) أكمل: <code>CH₃CH₂Cl + NaOH(ethanol) →</code> ____</p>
+              <input type="text" class="practice-input" placeholder="المعادلة الكاملة" data-accept="CH2=CH2+NaCl+H2O,CH₂=CH₂+NaCl+H₂O,إيثين" />
+              <button class="primary-btn small check-fill">تحقّق</button>
+              <div class="mcq-feedback"></div>
+            </div>
+
+            <div class="lesson-finish" data-lesson="1">
+              <div class="badge-preview">🏅 شارة <strong>"⚗️ خبير التحضير"</strong> — تُمنح عند تجاوز 70%.</div>
+              <button class="primary-btn" data-lesson-complete="1">إنهاء الحصة الأولى ✓</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="lesson2" type="button">انتقل للحصة الثانية ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 5. الحصة الثانية — تفاعلات الإضافة وماركوفنيكوف ====================== -->
+    <section id="lesson2" class="section section--lesson slide" aria-labelledby="lesson2Title">
+      <div class="section__inner lesson__inner">
+        <header class="section__header lesson__header">
+          <span class="section__num">05</span>
+          <h2 id="lesson2Title" class="section__title">📙 الحصة 2 — تفاعلات الألكينات وقاعدة ماركوفنيكوف</h2>
+          <div class="lesson__time">
+            <span class="lesson__chip">⏱ 35 دقيقة</span>
+            <span class="lesson__chip">مراجعة 7 د</span>
+            <span class="lesson__chip">أنواع التفاعلات 8 د</span>
+            <span class="lesson__chip">الإضافة الأربعة 15 د</span>
+            <span class="lesson__chip">تدريب 5 د</span>
+          </div>
+        </header>
+
+        <div class="lesson-tabs" role="tablist">
+          <button class="ltab active" role="tab" aria-selected="true" data-target="L2-p1">1) المراجعة الذكية</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L2-p2">2) أنواع التفاعلات</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L2-p3">3) الإضافة الأربعة</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L2-p4">4) ماركوفنيكوف</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L2-p5">✔ تدريب ص130</button>
+        </div>
+
+        <div class="lesson-panels">
+          <!-- 1) المراجعة -->
+          <div class="lpanel active" id="L2-p1" role="tabpanel">
+            <div class="flash-cards" data-flash>
+              <div class="flash-card active">
+                <span class="flash-num">1</span>
+                <p>التكسير → ألكان طويل ──Δ/Al₂O₃──► ألكين + ألكان أقصر</p>
+              </div>
+              <div class="flash-card">
+                <span class="flash-num">2</span>
+                <p>حذف HX → هالوجينوألكان + NaOH/ethanol → ألكين</p>
+              </div>
+              <div class="flash-card">
+                <span class="flash-num">3</span>
+                <p>نزع ماء → كحول + H₂SO₄/Δ → ألكين + H₂O</p>
+              </div>
+              <div class="flash-card">
+                <span class="flash-num">4</span>
+                <p>الطريقتان 2 و3 هما تفاعلَا حذف (Elimination).</p>
+              </div>
+              <div class="flash-controls">
+                <button class="next-btn small" data-flash-prev>السابقة</button>
+                <span class="flash-counter"><span data-flash-current>1</span> / 4</span>
+                <button class="next-btn small primary" data-flash-next>التالية ◄</button>
+              </div>
+            </div>
+
+            <div class="mcq-block highlight" data-mcq="L2-pivot">
+              <h4>السؤال المحوري</h4>
+              <pre class="rxn">CH₃CH=CH₂  +  ????  ──────►  CH₃CHBrCH₃</pre>
+              <p class="mcq-q">ما نوع التفاعل الذي حدث هنا؟</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">حذف (Elimination)</button>
+                <button class="option-btn" data-i="1" data-correct>إضافة (Addition)</button>
+                <button class="option-btn" data-i="2">استبدال (Substitution)</button>
+                <button class="option-btn" data-i="3">أكسدة (Oxidation)</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ أحسنت! نعكس اتجاه الحذف الذي درسناه أمس فنحصل على الإضافة — جوهر هذه الحصة." data-fb-wrong="❌ لاحظ أن المنتج مشبع وأن الجزيء الأصلي ألكين — لا حذف ولا استبدال."></div>
+            </div>
+          </div>
+
+          <!-- 2) أنواع التفاعلات -->
+          <div class="lpanel" id="L2-p2" role="tabpanel" hidden>
+            <div class="tree">
+              <div class="tree-root">تفاعلات الألكينات</div>
+              <div class="tree-branches">
+                <div class="tree-node primary">
+                  <strong>1) تفاعلات الإضافة (Addition)</strong>
+                  <ul>
+                    <li>الهدرجة (H₂)</li>
+                    <li>الهلجنة (X₂)</li>
+                    <li>إضافة HX</li>
+                    <li>الإماهة (H₂O)</li>
+                  </ul>
+                </div>
+                <div class="tree-node secondary">
+                  <strong>2) تفاعلات الأكسدة</strong>
+                  <ul>
+                    <li>مع KMnO₄ المخفّف البارد</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="callout">
+              <strong>المعادلة العامة للإضافة</strong>
+              <pre class="rxn">CH₂=CH₂  +  X─Y  ──────►  CH₂(X)─CH₂(Y)
+الرابطة π تنكسر · X يرتبط بكربون · Y يرتبط بالآخر</pre>
+            </div>
+
+            <div class="callout callout--accent">
+              <strong>الأكسدة بـ KMnO₄</strong>
+              <pre class="rxn">CH₂=CH₂ + [O] + H₂O ──KMnO₄ بارد──► CH₂(OH)─CH₂(OH)
+                                       إيثان-1,2-ثنائي ألكوهول</pre>
+              <p>الدليل المرئي: يتحوّل المحلول من <strong>البنفسجي</strong> إلى <strong>عديم اللون</strong>.</p>
+            </div>
+          </div>
+
+          <!-- 3) الإضافة الأربعة (تبويبات داخلية) -->
+          <div class="lpanel" id="L2-p3" role="tabpanel" hidden>
+            <div class="sub-tabs" role="tablist">
+              <button class="stab active" role="tab" aria-selected="true" data-target="L2-r1">📌 الهدرجة</button>
+              <button class="stab" role="tab" aria-selected="false" data-target="L2-r2">📌 الهلجنة</button>
+              <button class="stab" role="tab" aria-selected="false" data-target="L2-r3">📌 إضافة HX</button>
+              <button class="stab" role="tab" aria-selected="false" data-target="L2-r4">📌 الإماهة</button>
+            </div>
+
+            <div class="spanel active" id="L2-r1">
+              <h4>إضافة الهيدروجين (Hydrogenation)</h4>
+              <ul>
+                <li>الكاشف: <code>H₂(g)</code> · الحفاز: <code>Pt</code> أو <code>Ni</code> مسحوق</li>
+                <li>الحرارة: 150°C · الناتج: <strong>ألكان مشبع</strong></li>
+              </ul>
+              <pre class="rxn">CH₂=CH₂  +  H₂  ──Pt/Ni, 150°C──►  CH₃─CH₃
+إيثين                                إيثان</pre>
+              <div class="callout callout--accent">🏭 <strong>تطبيق صناعي:</strong> صناعة السمن النباتي — هدرجة الزيوت السائلة (غير مشبعة) لإنتاج المارجرين الصلب (مشبع).</div>
+            </div>
+
+            <div class="spanel" id="L2-r2" hidden>
+              <h4>إضافة الهالوجين (Halogenation)</h4>
+              <ul>
+                <li>الكاشف: <code>Br₂(aq)</code> أو <code>Cl₂</code></li>
+                <li>الظروف: درجة حرارة الغرفة · بدون ضوء</li>
+                <li>الدليل: <strong>اختفاء اللون البرتقالي</strong> لماء البروم</li>
+              </ul>
+              <pre class="rxn">CH₂=CH₂  +  Br₂  ──────►  CH₂Br─CH₂Br
+عديم اللون  برتقالي     1,2-ثنائي بروموإيثان (عديم اللون)</pre>
+              <p class="hint">شاهد المحاكاة الكاملة في قسم «المختبر الافتراضي» 🧪</p>
+            </div>
+
+            <div class="spanel" id="L2-r3" hidden>
+              <h4>إضافة هاليد الهيدروجين (Hydrohalogenation)</h4>
+              <p><strong>الجزيئات المتماثلة:</strong></p>
+              <pre class="rxn">CH₂=CH₂ + HBr ──► CH₃─CH₂Br · بروموإيثان</pre>
+              <p><strong>الجزيئات غير المتماثلة (هنا تدخل ماركوفنيكوف):</strong></p>
+              <pre class="rxn">CH₃─CH=CH₂ + HBr → احتمالان:
+  ► الناتج الرئيسي 🏆: CH₃─CHBr─CH₃ (2-بروموبروبان)
+  ► الناتج الثانوي : CH₃─CH₂─CH₂Br (1-بروموبروبان)</pre>
+            </div>
+
+            <div class="spanel" id="L2-r4" hidden>
+              <h4>إضافة بخار الماء — الإماهة (Hydration)</h4>
+              <ul>
+                <li>الكاشف: <code>H₂O(g)</code> بخار · الحفاز: <code>H₃PO₄</code></li>
+                <li>الضغط: 60 atm · الحرارة: 300°C</li>
+                <li>الناتج: <strong>كحول</strong></li>
+              </ul>
+              <pre class="rxn">CH₂=CH₂ + H₂O ──H₃PO₄/60atm──► CH₃─CH₂─OH
+                                  إيثانول</pre>
+              <div class="callout callout--accent">🏭 <strong>تطبيق صناعي:</strong> الإيثانول الصناعي للوقود الحيوي (Bioethanol)، الصناعات الدوائية، والمذيبات.</div>
+            </div>
+
+            <div class="cmp-table cmp-table--simple">
+              <div class="cmp-table__head">
+                <span>التفاعل</span>
+                <span>الكاشف</span>
+                <span>الظروف</span>
+                <span>الناتج</span>
+              </div>
+              <div class="cmp-row"><span>هدرجة</span><span>H₂</span><span>Pt/Ni · 150°C</span><span>ألكان</span></div>
+              <div class="cmp-row"><span>هلجنة</span><span>Br₂</span><span>درجة الغرفة</span><span>ثنائي هاليد</span></div>
+              <div class="cmp-row"><span>إضافة HX</span><span>HBr/HCl</span><span>درجة الغرفة</span><span>هالوجينوألكان</span></div>
+              <div class="cmp-row"><span>إماهة</span><span>H₂O(g)</span><span>H₃PO₄ · 60 atm</span><span>كحول</span></div>
+            </div>
+          </div>
+
+          <!-- 4) قاعدة ماركوفنيكوف -->
+          <div class="lpanel" id="L2-p4" role="tabpanel" hidden>
+            <div class="callout callout--gold">
+              <strong>⚖️ قاعدة ماركوفنيكوف (Markovnikov's Rule)</strong>
+              <p>عند إضافة <strong>HX</strong> إلى ألكين <strong>غير متماثل</strong>:</p>
+              <ul class="ul-tight">
+                <li>ذرة <strong>H</strong> ← ترتبط بالكربون <em>الأغنى بالهيدروجين</em></li>
+                <li>ذرة <strong>X</strong> ← ترتبط بالكربون <em>الأفقر بالهيدروجين</em></li>
+              </ul>
+              <p>💡 <em>"الغنيّ يزداد غنىً"</em> بالهيدروجين.</p>
+            </div>
+
+            <div class="markov-pick">
+              <h4>طبّق القاعدة:</h4>
+              <pre class="rxn">CH₃CH₂CH=CH₂  +  HCl  →  ?</pre>
+              <p>اختر الناتج الرئيسي:</p>
+              <div class="mcq-options" role="radiogroup" data-mcq="L2-markov">
+                <button class="option-btn" data-i="0" data-correct>CH₃CH₂CHClCH₃</button>
+                <button class="option-btn" data-i="1">CH₃CH₂CH₂CH₂Cl</button>
+                <button class="option-btn" data-i="2">CH₃CHClCH₂CH₃</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ صحيح! Cl يلتصق بالكربون الأقل هيدروجيناً (C2)." data-fb-wrong="❌ راجع: H يذهب إلى الكربون الأغنى بـH، وCl إلى الأفقر."></div>
+            </div>
+          </div>
+
+          <!-- 5) تدريب ص130 -->
+          <div class="lpanel" id="L2-p5" role="tabpanel" hidden>
+            <h4>📝 السؤال 5 — صفحة 130</h4>
+            <p>أكمل المعادلات وسمِّ الناتج:</p>
+
+            <div class="practice-q">
+              <p><strong>(أ)</strong> <code>CH₃CH=CH₂ + H₂ ──Pt──►</code> ____ </p>
+              <input type="text" class="practice-input" placeholder="الناتج" />
+            </div>
+            <div class="practice-q">
+              <p><strong>(ب)</strong> <code>CH₂=CHCH₃ + Br₂ ──►</code> ____ </p>
+              <input type="text" class="practice-input" placeholder="الناتج" />
+            </div>
+            <div class="practice-q">
+              <p><strong>(ج)</strong> <code>CH₂=CH₂ + HI ──►</code> ____ </p>
+              <input type="text" class="practice-input" placeholder="الناتج" />
+            </div>
+            <div class="practice-q">
+              <p><strong>(د)</strong> <code>CH₃CH=CH₂ + HBr ──►</code> ____ <em>(ماركوفنيكوف)</em></p>
+              <input type="text" class="practice-input" placeholder="الناتج الرئيسي" />
+            </div>
+
+            <details class="answer-toggle">
+              <summary>عرض نموذج الإجابة 👁</summary>
+              <div class="answer-body">
+                <pre class="rxn">(أ) CH₃CH₂CH₃ — البروبان
+(ب) CH₂BrCHBrCH₃ — 1,2-ثنائي بروموبروبان
+(ج) CH₃CH₂I — أيودوإيثان
+(د) CH₃CHBrCH₃ — 2-بروموبروبان (ماركوفنيكوف)</pre>
+              </div>
+            </details>
+
+            <div class="lesson-finish" data-lesson="2">
+              <div class="badge-preview">🏅 <strong>"🔗 سيد الإضافة"</strong> — أتقنت تفاعلات الإضافة الأربعة.</div>
+              <button class="primary-btn" data-lesson-complete="2">إنهاء الحصة الثانية ✓</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="lesson3" type="button">انتقل للحصة الثالثة ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 6. الحصة الثالثة — الآلية الإلكتروفيلية ====================== -->
+    <section id="lesson3" class="section section--lesson slide" aria-labelledby="lesson3Title">
+      <div class="section__inner lesson__inner">
+        <header class="section__header lesson__header">
+          <span class="section__num">06</span>
+          <h2 id="lesson3Title" class="section__title">📕 الحصة 3 — آلية الإضافة الإلكتروفيلية</h2>
+          <div class="lesson__time">
+            <span class="lesson__chip">⏱ 35 دقيقة</span>
+            <span class="lesson__chip">مفاهيم تمهيدية 8 د</span>
+            <span class="lesson__chip">فيديو 10 د</span>
+            <span class="lesson__chip">آلية HBr 10 د</span>
+            <span class="lesson__chip">تحدّي Br₂ 7 د</span>
+          </div>
+        </header>
+
+        <div class="lesson-tabs" role="tablist">
+          <button class="ltab active" role="tab" aria-selected="true" data-target="L3-p1">1) المفاهيم التمهيدية</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L3-p2">2) الانشطار</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L3-p3">3) آلية HBr</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L3-p4">4) تحدّي Br₂</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L3-p5">✔ تقييم</button>
+        </div>
+
+        <div class="lesson-panels">
+          <!-- 1) المفاهيم التمهيدية -->
+          <div class="lpanel active" id="L3-p1" role="tabpanel">
+            <div class="card-row four">
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#118ab2">
+                    <span class="flip-card__icon">🧲</span>
+                    <h3>الإلكتروفيل</h3>
+                    <p>ما الذي يجذب الإلكترونات؟</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#118ab2">
+                    <h4>Electrophile</h4>
+                    <p>محبّ الإلكترون · شحنة موجبة أو نقص إلكتروني.</p>
+                    <p>أمثلة: <code>H⁺</code>، <code>Br⁺</code>، الجزء <code>δ⁺</code> من <code>HBr</code>.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#2a9d8f">
+                    <span class="flip-card__icon">⚡</span>
+                    <h3>النيوكليوفيل</h3>
+                    <p>ما الذي يُعطي الإلكترونات؟</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#2a9d8f">
+                    <h4>Nucleophile</h4>
+                    <p>محبّ النواة · يحمل إلكترونات حرّة أو شحنة سالبة.</p>
+                    <p>أمثلة: <code>Br⁻</code>، <code>OH⁻</code>، <code>H₂O</code>.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#ef8354">
+                    <span class="flip-card__icon">⊕</span>
+                    <h3>الكاتيون الكربوني</h3>
+                    <p>ما هو Carbocation؟</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#ef8354">
+                    <h4>Carbocation</h4>
+                    <p>ذرة كربون تحمل شحنة موجبة <code>⁺C</code>.</p>
+                    <p>وسيط تفاعل غير مستقر — مؤقّت جداً.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="flip-card lesson-flip" tabindex="0">
+                <div class="flip-card__inner">
+                  <div class="flip-card__front" style="--lvl:#9d4edd">
+                    <span class="flip-card__icon">🔗</span>
+                    <h3>σ vs π</h3>
+                    <p>أيّ الرابطتين أقوى؟</p>
+                  </div>
+                  <div class="flip-card__back" style="--lvl:#9d4edd">
+                    <h4>المقارنة</h4>
+                    <p>σ (sigma) ← الأقوى ≈ 340 kJ/mol</p>
+                    <p>π (pi) ← الأضعف ≈ 270 kJ/mol</p>
+                    <p>لذا π هي التي <strong>تنكسر أولاً</strong>.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- 2) الانشطار -->
+          <div class="lpanel" id="L3-p2" role="tabpanel" hidden>
+            <div class="callout callout--accent">
+              <strong>🔬 الانشطار الهوموليتي (Homolytic)</strong>
+              <pre class="rxn">H─Cl  ──UV/Δ──►  H•  +  Cl•
+كل ذرة تأخذ إلكتروناً واحداً → ينتج جذور حرة (Radicals).
+يحدث في تفاعلات الاستبدال الضوئي للألكانات.</pre>
+            </div>
+
+            <div class="callout callout--gold">
+              <strong>⚡ الانشطار الهيتروليتي (Heterolytic)</strong>
+              <pre class="rxn">H─Br  ──وسط قطبي──►  H⁺  +  Br⁻
+ذرة واحدة تأخذ كلا الإلكترونين → ينتج أيونات.
+يحدث في إضافة HBr للألكينات ← هذا درسنا!</pre>
+            </div>
+
+            <div class="dual-card">
+              <div>
+                <h4>HBr (قطبي)</h4>
+                <pre class="rxn">δ⁺   δ⁻
+H ─── Br
+الجزء H هو الإلكتروفيل مباشرة.</pre>
+              </div>
+              <div>
+                <h4>Br₂ (غير قطبي)</h4>
+                <pre class="rxn">Br ─── Br
+لا قطبية أصلاً — كيف يتصرّف كإلكتروفيل؟
+↓ سنجيب في تبويب "تحدّي Br₂"</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3) آلية HBr خطوة بخطوة -->
+          <div class="lpanel" id="L3-p3" role="tabpanel" hidden>
+            <p class="hint">اضغط على الأزرار لكشف الخطوات بالترتيب.</p>
+
+            <div class="mech-stepper" data-mech="HBr">
+              <div class="mech-step active" data-step="0">
+                <h4>📍 نقطة البداية</h4>
+                <pre class="rxn">CH₂═CH₂  +  H─Br
+
+• الرابطة π: كثافة إلكترونية عالية فوق وتحت الذرتين
+• HBr قطبي: H(δ⁺) ─── Br(δ⁻)</pre>
+              </div>
+              <div class="mech-step" data-step="1" hidden>
+                <h4>📍 الخطوة 1: اقتراب الإلكتروفيل</h4>
+                <pre class="rxn">الجزء H(δ⁺) يقترب من سحابة π الغنية.
+الرابطة π تهاجم H(δ⁺) — وليس العكس!
+→ سهم منحنٍ من سحابة π نحو H</pre>
+              </div>
+              <div class="mech-step" data-step="2" hidden>
+                <h4>📍 الخطوة 2: كسر الرابطتين</h4>
+                <pre class="rxn">• π تنكسر هيتروليتياً: إلكتروناها → H
+• H─Br تنكسر هيتروليتياً: إلكتروناها → Br
+
+النتيجة: CH₃─⁺CH₂  +  Br⁻
+        كاتيون كربوني   نيوكليوفيل</pre>
+              </div>
+              <div class="mech-step" data-step="3" hidden>
+                <h4>📍 الخطوة 3: هجوم النيوكليوفيل</h4>
+                <pre class="rxn">Br⁻ (غني) يهاجم C⁺ (فقير)
+→ تكوين رابطة C─Br جديدة
+
+الناتج النهائي: CH₃─CH₂─Br
+              بروموإيثان</pre>
+              </div>
+              <div class="mech-controls">
+                <button class="next-btn small" data-mech-prev>السابقة</button>
+                <span class="mech-counter"><span data-mech-current>1</span> / 4</span>
+                <button class="next-btn small primary" data-mech-next>التالية ◄</button>
+              </div>
+            </div>
+
+            <div class="callout callout--gold">
+              <strong>ملخّص الآلية</strong>
+              <ol class="ol-tight">
+                <li>الإلكتروفيل يُضاف على الرابطة π (π تكسر · σ تبقى).</li>
+                <li>تكوين كاتيون كربوني وسيط <code>C⁺</code>.</li>
+                <li>النيوكليوفيل يهاجم <code>C⁺</code> ويُكمل الرابطة الجديدة.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- 4) تحدّي Br₂ -->
+          <div class="lpanel" id="L3-p4" role="tabpanel" hidden>
+            <div class="callout callout--accent">
+              <strong>🤔 سؤال تحدٍّ</strong>
+              <p>في تفاعل <code>CH₂=CH₂ + Br₂</code> (جزيء غير قطبي):</p>
+              <ul class="ul-tight">
+                <li><code>Br₂</code> ليس فيه قطبية → لا يوجد جزء <code>δ⁺</code> واضح.</li>
+                <li>إذن كيف يتصرّف <code>Br₂</code> كإلكتروفيل؟</li>
+              </ul>
+            </div>
+
+            <details class="answer-toggle">
+              <summary>أظهر التفسير 💡</summary>
+              <div class="answer-body">
+                <h4>الخطوة 1: الاقتراب</h4>
+                <p>عند اقتراب <code>Br₂</code> من سحابة π عالية الكثافة، تتأثّر إلكترونات Br الأقرب.</p>
+
+                <h4>الخطوة 2: الاستقطاب المؤقّت (Induced Polarity)</h4>
+                <pre class="rxn">سحابة π تطرد إلكترونات Br الأقرب
+→ Brₐ يصبح Brδ⁺ (الأقرب)
+→ Brᵦ يصبح Brδ⁻ (الأبعد)
+الجزيء المُستقطب: δ⁺Br ─── Brδ⁻</pre>
+
+                <h4>الخطوة 3: نفس التسلسل!</h4>
+                <p>الآن <code>Brδ⁺</code> هو الإلكتروفيل، فيحدث ما حدث مع <code>H</code> في <code>HBr</code>:</p>
+                <pre class="rxn">π تهاجم Brδ⁺ → كاتيون كربوني + Br⁻
+ثم Br⁻ يهاجم C⁺ → 1,2-ثنائي بروموإيثان</pre>
+
+                <div class="callout callout--gold">
+                  <strong>الخلاصة</strong>
+                  <p>سواء كان الجزيء قطبياً (HBr) أم غير قطبي (Br₂)، الرابطة π الغنية بالإلكترونات تستقطبه وتجعله إلكتروفيلاً → <strong>الآلية واحدة دائماً</strong>.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <!-- 5) تقييم ختامي -->
+          <div class="lpanel" id="L3-p5" role="tabpanel" hidden>
+            <div class="mcq-block" data-mcq="L3-quiz1">
+              <p class="mcq-q">1) خلال الإضافة الإلكتروفيلية، ما الخطوة الأولى؟</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">الأنيون يهاجم الرابطة σ</button>
+                <button class="option-btn" data-i="1" data-correct>الإلكتروفيل يهاجم سحابة π الغنية</button>
+                <button class="option-btn" data-i="2">كلا الإلكترونين يذهبان لـ C</button>
+                <button class="option-btn" data-i="3">جذر حرّ يكسر الرابطة</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ ممتاز — هذا جوهر آلية الإضافة الإلكتروفيلية." data-fb-wrong="❌ راجع تبويب «آلية HBr»."></div>
+            </div>
+
+            <div class="mcq-block" data-mcq="L3-quiz2">
+              <p class="mcq-q">2) جزيء <code>Br₂</code> غير القطبي لا يمكنه التفاعل مع الألكينات بآلية الإضافة الإلكتروفيلية. (صح أم خطأ)</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">صح</button>
+                <button class="option-btn" data-i="1" data-correct>خطأ</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ خطأ — يستقطبه الألكين مؤقتاً ثم يحدث نفس التسلسل." data-fb-wrong="❌ راجع تبويب «تحدّي Br₂»."></div>
+            </div>
+
+            <div class="lesson-finish" data-lesson="3">
+              <div class="badge-preview">🏅 <strong>"⚡ خبير الآليات"</strong> — أتقنت الإضافة الإلكتروفيلية.</div>
+              <button class="primary-btn" data-lesson-complete="3">إنهاء الحصة الثالثة ✓</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="lesson4" type="button">انتقل للحصة الرابعة ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 7. الحصة الرابعة — الكاتيون الكربوني ====================== -->
+    <section id="lesson4" class="section section--lesson slide" aria-labelledby="lesson4Title">
+      <div class="section__inner lesson__inner">
+        <header class="section__header lesson__header">
+          <span class="section__num">07</span>
+          <h2 id="lesson4Title" class="section__title">📒 الحصة 4 — الكاتيون الكربوني واستقراره</h2>
+          <div class="lesson__time">
+            <span class="lesson__chip">⏱ 35 دقيقة</span>
+            <span class="lesson__chip">مراجعة 5 د</span>
+            <span class="lesson__chip">الأنواع 8 د</span>
+            <span class="lesson__chip">التأثير الحثي 7 د</span>
+            <span class="lesson__chip">برهان ماركوفنيكوف 10 د</span>
+            <span class="lesson__chip">تمرين 5 د</span>
+          </div>
+        </header>
+
+        <div class="lesson-tabs" role="tablist">
+          <button class="ltab active" role="tab" aria-selected="true" data-target="L4-p1">1) مراجعة</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L4-p2">2) الأنواع 1°/2°/3°</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L4-p3">3) التأثير الحثي</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L4-p4">4) برهان ماركوفنيكوف</button>
+          <button class="ltab" role="tab" aria-selected="false" data-target="L4-p5">✔ التقييم</button>
+        </div>
+
+        <div class="lesson-panels">
+          <!-- 1) مراجعة -->
+          <div class="lpanel active" id="L4-p1" role="tabpanel">
+            <pre class="rxn rxn--big">CH₂═CH₂  +  H─Br
+     ↓ الخطوة 1
+ CH₃─⁺CH₂  +  Br⁻       [كاتيون كربوني وسيط]
+     ↓ الخطوة 2
+ CH₃─CH₂─Br</pre>
+
+            <div class="mcq-block" data-mcq="L4-pivot">
+              <p class="mcq-q">الكاتيون <code>CH₃─⁺CH₂</code> هو:</p>
+              <div class="mcq-options" role="radiogroup">
+                <button class="option-btn" data-i="0">وسيط مستقر يدوم طويلاً</button>
+                <button class="option-btn" data-i="1" data-correct>وسيط غير مستقر (مؤقّت)</button>
+                <button class="option-btn" data-i="2">الناتج النهائي</button>
+                <button class="option-btn" data-i="3">لا علاقة له بالتفاعل</button>
+              </div>
+              <div class="mcq-feedback" data-fb-correct="✅ صحيح — وسيط يعيش جزءاً من الثانية فقط." data-fb-wrong="❌ تذكّر طبيعة الكاتيون الكربوني."></div>
+            </div>
+          </div>
+
+          <!-- 2) الأنواع -->
+          <div class="lpanel" id="L4-p2" role="tabpanel" hidden>
+            <div class="card-row three">
+              <article class="cation-card primary">
+                <h4>🟢 أوّلي 1°</h4>
+                <pre class="rxn">⁺CH₂─CH₂─CH₃</pre>
+                <p>C⁺ مرتبط بمجموعة ألكيل واحدة فقط أو بـ H.</p>
+                <div class="stars">★☆☆ <em>ضعيف جداً</em></div>
+              </article>
+              <article class="cation-card secondary">
+                <h4>🟡 ثانوي 2°</h4>
+                <pre class="rxn">CH₃─⁺CH─CH₃</pre>
+                <p>C⁺ مرتبط بمجموعتي ألكيل.</p>
+                <div class="stars">★★☆ <em>متوسط</em></div>
+              </article>
+              <article class="cation-card tertiary">
+                <h4>🔴 ثالثي 3°</h4>
+                <pre class="rxn">     CH₃
+      |
+CH₃─⁺C─CH₃</pre>
+                <p>C⁺ مرتبط بثلاث مجموعات ألكيل.</p>
+                <div class="stars">★★★ <em>قوي جداً</em></div>
+              </article>
+            </div>
+
+            <div class="stability-bar" aria-label="مقياس الاستقرار">
+              <span>أضعف</span>
+              <div class="bar">
+                <span class="step">CH₃⁺</span>
+                <span class="step">1°</span>
+                <span class="step active">2°</span>
+                <span class="step active">3°</span>
+              </div>
+              <span>أقوى</span>
+            </div>
+          </div>
+
+          <!-- 3) التأثير الحثي -->
+          <div class="lpanel" id="L4-p3" role="tabpanel" hidden>
+            <div class="callout">
+              <strong>التأثير الحثي (Inductive Effect)</strong>
+              <p>مجموعات الألكيل (مثل <code>CH₃</code>، <code>C₂H₅</code>) <em>مانحة</em> للإلكترونات بسبب ميلها لدفع الكثافة الإلكترونية نحو الكربون المجاور.</p>
+              <pre class="rxn">CH₃ →→→→ ⁺C
+كلما زادت مجموعات الألكيل → زادت الإلكترونات المُمدَّة
+       → قلّت الشحنة الموجبة الفعّالة → زاد الاستقرار</pre>
+            </div>
+
+            <div class="cation-classify" data-classify>
+              <h4>صنّف الكاتيونات التالية:</h4>
+              <div class="classify-items">
+                <div class="ci" draggable="true" data-cat="3">A: (CH₃)₃C⁺</div>
+                <div class="ci" draggable="true" data-cat="1">B: CH₃CH₂⁺CH₂</div>
+                <div class="ci" draggable="true" data-cat="2">C: (CH₃)₂⁺CH</div>
+                <div class="ci" draggable="true" data-cat="2">D: CH₃⁺CHCH₂CH₃</div>
+              </div>
+              <div class="classify-bins">
+                <div class="bin" data-bin="1"><strong>1° أوّلي</strong></div>
+                <div class="bin" data-bin="2"><strong>2° ثانوي</strong></div>
+                <div class="bin" data-bin="3"><strong>3° ثالثي</strong></div>
+              </div>
+              <div class="mcq-feedback" data-classify-fb></div>
+            </div>
+          </div>
+
+          <!-- 4) برهان ماركوفنيكوف -->
+          <div class="lpanel" id="L4-p4" role="tabpanel" hidden>
+            <div class="callout callout--accent">
+              <strong>🤔 السؤال المحوري</strong>
+              <p>عند تفاعل البروبين <code>CH₃CH=CH₂</code> مع <code>HBr</code>، أيٌّ من الكربونين يرتبط بـ H؟ دعونا نحلّل الاحتمالين.</p>
+            </div>
+
+            <details class="answer-toggle" open>
+              <summary>الاحتمال 1: H على C1 — البروبين يصبح ثانوياً 2° ★★☆</summary>
+              <div class="answer-body">
+                <pre class="rxn">¹CH₃─²CH═³CH₂  +  H─Br
+       ↓
+¹CH₃─²CH─³CH₃  +  Br⁻
+       ⁺          (كاتيون على C2)
+
+ثم Br⁻ يهاجم → CH₃─CHBr─CH₃
+الناتج: <strong>2-بروموبروبان</strong></pre>
+              </div>
+            </details>
+
+            <details class="answer-toggle">
+              <summary>الاحتمال 2: H على C2 — البروبين يصبح أوّلياً 1° ★☆☆</summary>
+              <div class="answer-body">
+                <pre class="rxn">¹CH₃─²CH═³CH₂  +  H─Br
+       ↓
+¹CH₃─²CH₂─³CH₂⁺  +  Br⁻
+                (كاتيون على C3)
+
+ثم Br⁻ يهاجم → CH₃─CH₂─CH₂Br
+الناتج: 1-بروموبروبان</pre>
+              </div>
+            </details>
+
+            <div class="cmp-table cmp-table--simple">
+              <div class="cmp-table__head"><span></span><span>الاحتمال 1</span><span>الاحتمال 2</span></div>
+              <div class="cmp-row"><span>موضع H</span><span>C1</span><span>C2</span></div>
+              <div class="cmp-row"><span>موضع Br</span><span>C2</span><span>C1</span></div>
+              <div class="cmp-row"><span>الكاتيون</span><span>ثانوي 2°</span><span>أوّلي 1°</span></div>
+              <div class="cmp-row"><span>الاستقرار</span><span>★★☆ أعلى</span><span>★☆☆ أدنى</span></div>
+              <div class="cmp-row"><span>الناتج</span><span>2-بروموبروبان 🏆</span><span>1-بروموبروبان</span></div>
+              <div class="cmp-row"><span>النسبة</span><span>الرئيسي (>90%)</span><span>ثانوي</span></div>
+            </div>
+
+            <div class="callout callout--gold">
+              <strong>🏆 الوصول إلى ماركوفنيكوف من الآلية</strong>
+              <p>التفاعل يسلك دائماً الطريق الذي يُنتج <strong>الكاتيون الأكثر استقراراً</strong>. لذلك يرتبط H بالكربون الأغنى بـH، لأن ذلك يولّد أعلى استقرار للوسيط.</p>
+              <p>✅ ماركوفنيكوف ليست قاعدة عشوائية — إنها نتيجة مباشرة لاستقرار الكاتيون الكربوني.</p>
+            </div>
+          </div>
+
+          <!-- 5) التقييم الختامي -->
+          <div class="lpanel" id="L4-p5" role="tabpanel" hidden>
+            <div class="practice-q">
+              <p><strong>1)</strong> رتّب الكاتيونات التالية من الأقل إلى الأكثر استقراراً:</p>
+              <p><code>(CH₃)₃C⁺  |  CH₃CH₂⁺CH₂  |  (CH₃)₂⁺CH</code></p>
+              <input type="text" class="practice-input" placeholder="الترتيب من الأقل إلى الأكثر..." />
+            </div>
+
+            <div class="practice-q">
+              <p><strong>2)</strong> لماذا يتكوّن الكاتيون الثالثي أسرع من الكاتيون الأوّلي في الإضافة الإلكتروفيلية؟</p>
+              <textarea rows="2" class="practice-input" placeholder="إجابة مقالية قصيرة..."></textarea>
+            </div>
+
+            <div class="practice-q">
+              <p><strong>3)</strong> أثبِت بالآلية أن تفاعل البيوت-1-ين مع HI يُعطي 2-أيودوبيوتان وليس 1-أيودوبيوتان.</p>
+              <textarea rows="3" class="practice-input" placeholder="حلّل الكاتيونين الممكنين..."></textarea>
+            </div>
+
+            <details class="answer-toggle">
+              <summary>عرض نموذج الإجابة 👁</summary>
+              <div class="answer-body">
+                <pre class="rxn">1) CH₃CH₂⁺CH₂  <  (CH₃)₂⁺CH  <  (CH₃)₃C⁺
+
+2) لأنّ الكاتيون الثالثي محاط بثلاث مجموعات ألكيل مانحة
+   للإلكترونات (تأثير حثي إيجابي)، فتُمدّه بالكثافة
+   الإلكترونية وتقلّل شحنته الموجبة الفعّالة → استقرار أعلى.
+
+3) CH₃CH₂CH=CH₂ + HI:
+   • H على C1 → ⁺C على C2 = ثانوي 2° ★★☆ (الأكثر استقراراً)
+   • H على C2 → ⁺C على C1 = أولي 1° ★☆☆
+   ⇒ الناتج الرئيسي: CH₃CH₂─CHI─CH₃ (2-أيودوبيوتان).</pre>
+              </div>
+            </details>
+
+            <div class="lesson-finish" data-lesson="4">
+              <div class="badge-preview">🏅 <strong>"🔬 المحلّل الكيميائي"</strong> + <strong>"🎓 إتمام رحلة الألكينات"</strong></div>
+              <button class="primary-btn" data-lesson-complete="4">إنهاء الحصة الرابعة ✓</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="video" type="button">انتقل لتطبيق الفيديو التفاعلي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 8. الفيديو التفاعلي ====================== -->
     <section id="video" class="section section--video slide" aria-labelledby="videoTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">04</span>
+          <span class="section__num">08</span>
           <h2 id="videoTitle" class="section__title">الفيديو التفاعلي</h2>
           <p class="section__lead">شاهد الفيديو وأجب عن الأسئلة التي تظهر في توقيتاتها — لا يمكن تجاوز السؤال إلا بإجابة صحيحة.</p>
         </header>
@@ -300,7 +1235,7 @@
     <section id="lab" class="section section--lab slide" aria-labelledby="labTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">05</span>
+          <span class="section__num">09</span>
           <h2 id="labTitle" class="section__title">المختبر الافتراضي</h2>
           <p class="section__lead">تجربة "اختفاء لون ماء البروم" — اختبر الفرق بين الألكان والألكين.</p>
         </header>
@@ -357,7 +1292,7 @@
     <section id="games" class="section section--games slide" aria-labelledby="gamesTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">06</span>
+          <span class="section__num">10</span>
           <h2 id="gamesTitle" class="section__title">الأنشطة التفاعلية</h2>
           <p class="section__lead">ثلاثة أنشطة مختلفة تختبر فهمك بأسلوب ممتع.</p>
         </header>
@@ -423,7 +1358,7 @@
     <section id="ar" class="section section--ar slide" aria-labelledby="arTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">07</span>
+          <span class="section__num">11</span>
           <h2 id="arTitle" class="section__title">تجربة الواقع المعزز</h2>
           <p class="section__lead">دوّر الجزيء بنفسك ولاحظ هندسة الرابطة المزدوجة.</p>
         </header>
@@ -466,7 +1401,7 @@
     <section id="tutor" class="section section--tutor slide" aria-labelledby="tutorTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">08</span>
+          <span class="section__num">12</span>
           <h2 id="tutorTitle" class="section__title">المساعد الذكي</h2>
           <p class="section__lead">معلّم كيمياء افتراضي يجيب أسئلتك ويوجّهك دون أن يعطيك الإجابة مباشرة.</p>
         </header>
@@ -505,7 +1440,7 @@
     <section id="quiz" class="section section--quiz slide" aria-labelledby="quizTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">09</span>
+          <span class="section__num">13</span>
           <h2 id="quizTitle" class="section__title">التقييم النهائي</h2>
           <p class="section__lead">12 سؤالاً متنوّعاً · مدة 15 دقيقة · علامة النجاح 80%.</p>
         </header>
@@ -604,7 +1539,7 @@
     <section id="certificate" class="section section--certificate slide" aria-labelledby="certTitle">
       <div class="section__inner">
         <header class="section__header">
-          <span class="section__num">10</span>
+          <span class="section__num">14</span>
           <h2 id="certTitle" class="section__title">شهادة الإتقان</h2>
           <p class="section__lead">يحصل عليها من اجتاز التقييم النهائي بنسبة 80% فأعلى.</p>
         </header>
@@ -830,6 +1765,7 @@
   <script src="js/quiz-engine.js" defer></script>
   <script src="js/video-questions.js" defer></script>
   <script src="js/certificate.js" defer></script>
+  <script src="js/lessons.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>
