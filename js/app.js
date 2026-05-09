@@ -16,7 +16,7 @@
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
   const byId = (id) => document.getElementById(id);
-  const SECTIONS = ['hero', 'avatar', 'objectives', 'lesson1', 'lesson2', 'lesson3', 'lesson4', 'video', 'lab', 'games', 'ar', 'tutor', 'quiz', 'certificate'];
+  const SECTIONS = ['hero', 'avatar', 'objectives', 'lesson1', 'lesson2', 'lesson3', 'lesson4', 'lab', 'games', 'ar', 'tutor', 'quiz', 'certificate'];
 
   /* ============================================================
      1. التنقّل + القائمة المتجاوبة + التمرير الناعم
@@ -989,7 +989,7 @@
       const labels = {
         hero: 'الرئيسية', avatar: 'المعلّم', objectives: 'الأهداف',
         lesson1: 'الحصة 1', lesson2: 'الحصة 2', lesson3: 'الحصة 3', lesson4: 'الحصة 4',
-        video: 'الفيديو', lab: 'المختبر', games: 'الأنشطة',
+        lab: 'المختبر', games: 'الأنشطة',
         ar: 'الواقع المعزز', tutor: 'المساعد', quiz: 'التقييم', certificate: 'الشهادة'
       };
       SECTIONS.forEach(id => {
@@ -1044,11 +1044,6 @@
     renderDashboard();
   });
 
-  window.addEventListener('section:complete', (e) => {
-    if (e.detail && e.detail.id === 'video' && e.detail.partial >= 1) {
-      markVisited('video');
-    }
-  });
 
   /* ============================================================
      13. زر إعادة تعيين كل التقدّم

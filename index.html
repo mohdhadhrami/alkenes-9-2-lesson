@@ -19,6 +19,7 @@
   <!-- Three.js for 3D molecular animations -->
   <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js" defer></script>
   <script src="js/mol3d.js" defer></script>
+  <script src="js/mech-viz.js" defer></script>
 </head>
 <body data-theme="light" data-font-size="medium">
 
@@ -55,11 +56,12 @@
       <a href="#avatar" data-section="avatar"><span class="drawer__nav-num">02</span><span class="drawer__nav-label">👨‍🏫 المعلّم</span></a>
       <a href="#objectives" data-section="objectives"><span class="drawer__nav-num">03</span><span class="drawer__nav-label">🎯 الأهداف</span></a>
       <a href="#lesson1" data-section="lesson1"><span class="drawer__nav-num">04</span><span class="drawer__nav-label">📗 الحصة 1 — التحضير</span></a>
+      <a href="#lab" data-section="lab"><span class="drawer__nav-num">04A</span><span class="drawer__nav-label">⚛️ المختبر الافتراضي</span></a>
+      <a href="#ivid1" data-section="ivid1"><span class="drawer__nav-num">04▶</span><span class="drawer__nav-label">📺 فيديو تفاعلي 1</span></a>
       <a href="#lesson2" data-section="lesson2"><span class="drawer__nav-num">05</span><span class="drawer__nav-label">📙 الحصة 2 — الإضافة وماركوفنيكوف</span></a>
       <a href="#lesson3" data-section="lesson3"><span class="drawer__nav-num">06</span><span class="drawer__nav-label">📕 الحصة 3 — الآلية الإلكتروفيلية</span></a>
+      <a href="#ivid2" data-section="ivid2"><span class="drawer__nav-num">06▶</span><span class="drawer__nav-label">📺 فيديو تفاعلي 2</span></a>
       <a href="#lesson4" data-section="lesson4"><span class="drawer__nav-num">07</span><span class="drawer__nav-label">📒 الحصة 4 — الكاتيون الكربوني</span></a>
-      <a href="#video" data-section="video"><span class="drawer__nav-num">08</span><span class="drawer__nav-label">📺 الفيديو</span></a>
-      <a href="#lab" data-section="lab"><span class="drawer__nav-num">09</span><span class="drawer__nav-label">⚛️ المختبر</span></a>
       <a href="#games" data-section="games"><span class="drawer__nav-num">10</span><span class="drawer__nav-label">🎮 الأنشطة</span></a>
       <a href="#ar" data-section="ar"><span class="drawer__nav-num">11</span><span class="drawer__nav-label">🥽 الواقع المعزز</span></a>
       <a href="#tutor" data-section="tutor"><span class="drawer__nav-num">12</span><span class="drawer__nav-label">🤖 المساعد</span></a>
@@ -569,6 +571,97 @@
             </div>
           </div>
         </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="lab" type="button">انتقل للمختبر الافتراضي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 4A. المختبر الافتراضي — بعد الحصة الأولى ====================== -->
+    <section id="lab" class="section section--lab slide" aria-labelledby="labTitle">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num">04A</span>
+          <h2 id="labTitle" class="section__title">المختبر الافتراضي</h2>
+          <p class="section__lead">تجربة "اختفاء لون ماء البروم" — اختبر الفرق بين الألكان والألكين.</p>
+        </header>
+
+        <div class="lab-stage glass">
+          <div class="lab-bench">
+            <div class="test-tube" data-tube="A">
+              <div class="test-tube__label">أنبوب A</div>
+              <div class="test-tube__liquid" id="tubeA"></div>
+              <div class="test-tube__cap"></div>
+            </div>
+
+            <div class="test-tube" data-tube="B">
+              <div class="test-tube__label">أنبوب B</div>
+              <div class="test-tube__liquid" id="tubeB"></div>
+              <div class="test-tube__cap"></div>
+            </div>
+          </div>
+
+          <div class="lab-controls">
+            <h3>اختر المتفاعل المضاف لكل أنبوب:</h3>
+            <div class="lab-row">
+              <span class="lab-row__name">أنبوب A:</span>
+              <button class="reagent-btn" data-tube="A" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
+              <button class="reagent-btn" data-tube="A" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
+            </div>
+            <div class="lab-row">
+              <span class="lab-row__name">أنبوب B:</span>
+              <button class="reagent-btn" data-tube="B" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
+              <button class="reagent-btn" data-tube="B" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
+            </div>
+
+            <div id="labFeedback" class="lab-feedback" role="status" aria-live="polite">
+              <p>💡 ابدأ بإضافة متفاعل لكل أنبوب ولاحظ التغير اللوني.</p>
+            </div>
+
+            <div class="lab-question" id="labQuestion" hidden>
+              <h4>سؤال استنتاجي</h4>
+              <p>ما الذي تستنتجه عن نوع الرابطة في كل مركّب؟</p>
+              <textarea id="labAnswer" rows="3" placeholder="اكتب استنتاجك هنا..."></textarea>
+              <button class="primary-btn" id="submitLabAnswer">حفظ الاستنتاج</button>
+              <div id="labAnswerFeedback" class="hint" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="ivid1" type="button">انتقل للفيديو التفاعلي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 4B. فيديو تفاعلي 1 — بعد الحصة الأولى ====================== -->
+    <section id="ivid1" class="section slide ivid-section" aria-labelledby="ivid1Title">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num" style="font-size:1.4em">📺</span>
+          <div>
+            <h2 id="ivid1Title" class="section__title">فيديو تفاعلي — طرق تحضير الألكينات</h2>
+            <p class="section__desc" style="margin:4px 0 0;color:var(--text-soft);font-size:.9em">شاهد الفيديو وأجب عن الأسئلة المدمجة — الإجابة الخاطئة تُعيدك لمراجعة المقطع</p>
+          </div>
+        </header>
+
+        <!-- مسار علامات الأسئلة -->
+        <div class="ivid-track-wrap">
+          <div class="ivid-track" id="ivid1-track"></div>
+        </div>
+
+        <!-- المشغّل -->
+        <div class="ivid-wrap" id="ivid1-wrap">
+          <div id="yt-ivid1"></div>
+          <!-- طبقة السؤال -->
+          <div class="ivid-overlay hidden" id="ivid1-overlay"
+               role="dialog" aria-modal="true" aria-label="سؤال تفاعلي">
+          </div>
+        </div>
+
+        <!-- نتائج نهاية الفيديو -->
+        <div class="ivid-results-panel hidden" id="ivid1-results"></div>
 
         <div class="section__cta">
           <button class="next-btn" data-next="lesson2" type="button">انتقل للحصة الثانية ↓</button>
@@ -1097,7 +1190,7 @@
           <!-- 2) الانشطار -->
           <div class="lpanel" id="L3-p2" role="tabpanel" hidden>
             <div class="callout callout--accent">
-              <strong>🔬 الانشطار الهوموليتي (Homolytic)</strong>
+              <strong>🔬 الانشطار المتجانس</strong>
               <div class="sxn" style="margin:8px 0">
                 <span class="sxn-mol"><span class="h-break"><span class="a-h">H</span><span class="a-bond">─</span><span class="a-cl">Cl</span></span></span>
                 <div class="sxn-arrow">──<span class="sxn-cond">UV / Δ</span>──►</div>
@@ -1109,7 +1202,7 @@
             </div>
 
             <div class="callout callout--gold">
-              <strong>⚡ الانشطار الهيتروليتي (Heterolytic)</strong>
+              <strong>⚡ الانشطار غير المتجانس</strong>
               <div class="sxn" style="margin:8px 0">
                 <span class="sxn-mol"><span class="h-break"><span class="a-h">H</span><span class="a-bond">─</span><span class="a-br">Br</span></span></span>
                 <div class="sxn-arrow">──<span class="sxn-cond">وسط قطبي</span>──►</div>
@@ -1144,6 +1237,23 @@
 
           <!-- 3) آلية HBr خطوة بخطوة -->
           <div class="lpanel" id="L3-p3" role="tabpanel" hidden>
+
+            <!-- ══ محاكاة Three.js ══ -->
+            <div id="mechVizContainer" class="mech-viz-wrap">
+              <div class="mech-viz-header">
+                <span class="mech-viz-title">🔬 تصوّر ثلاثي الأبعاد — إضافة HBr (انشطار غير متجانس)</span>
+                <button class="mech-viz-replay" type="button">↺ إعادة</button>
+              </div>
+              <div class="mech-viz-canvas"></div>
+              <div class="mech-viz-phase-desc"></div>
+              <div class="mech-viz-legend">
+                <span style="color:#2dd4bf">●</span> إلكترونات π تنتقل نحو H⁺ &nbsp;·&nbsp;
+                <span style="color:#f43f5e">●</span> إلكترونات H–Br تنتقل نحو Br &nbsp;·&nbsp;
+                <span style="color:#22c55e">─</span> رابطة C–H جديدة &nbsp;·&nbsp;
+                <span style="color:#fb923c">⊕</span> كاتيون C⁺
+              </div>
+            </div>
+
             <p class="hint">اضغط على الأزرار لكشف الخطوات بالترتيب.</p>
 
             <div class="mech-stepper" data-mech="HBr">
@@ -1170,7 +1280,7 @@
               <div class="mech-step" data-step="2" hidden>
                 <h4>📍 الخطوة 2: كسر الرابطتين</h4>
                 <ul class="ul-tight" style="font-size:0.9em;margin-bottom:8px">
-                  <li><span class="h-break" style="font-family:monospace">π</span> تنكسر هيتروليتياً: إلكتروناها → <span class="a-h">H</span></li>
+                  <li><span class="h-break" style="font-family:monospace">π</span> تنكسر بشكل غير متجانس: إلكتروناها → <span class="a-h">H</span></li>
                   <li><span class="a-h">H</span><span style="font-family:monospace">─</span><span class="a-br">Br</span> تنكسر: إلكتروناها → <span class="a-br">Br</span></li>
                 </ul>
                 <div class="sxn">
@@ -1275,6 +1385,40 @@
             </div>
           </div>
         </div>
+
+        <div class="section__cta">
+          <button class="next-btn" data-next="ivid2" type="button">انتقل للفيديو التفاعلي ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 6B. فيديو تفاعلي 2 — بعد الحصة الثالثة ====================== -->
+    <section id="ivid2" class="section slide ivid-section" aria-labelledby="ivid2Title">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__num" style="font-size:1.4em">📺</span>
+          <div>
+            <h2 id="ivid2Title" class="section__title">فيديو تفاعلي — آلية الإضافة الإلكتروفيلية</h2>
+            <p class="section__desc" style="margin:4px 0 0;color:var(--text-soft);font-size:.9em">شاهد الفيديو وأجب عن الأسئلة المدمجة — الإجابة الخاطئة تُعيدك لمراجعة المقطع</p>
+          </div>
+        </header>
+
+        <!-- مسار علامات الأسئلة -->
+        <div class="ivid-track-wrap">
+          <div class="ivid-track" id="ivid2-track"></div>
+        </div>
+
+        <!-- المشغّل -->
+        <div class="ivid-wrap" id="ivid2-wrap">
+          <div id="yt-ivid2"></div>
+          <!-- طبقة السؤال -->
+          <div class="ivid-overlay hidden" id="ivid2-overlay"
+               role="dialog" aria-modal="true" aria-label="سؤال تفاعلي">
+          </div>
+        </div>
+
+        <!-- نتائج نهاية الفيديو -->
+        <div class="ivid-results-panel hidden" id="ivid2-results"></div>
 
         <div class="section__cta">
           <button class="next-btn" data-next="lesson4" type="button">انتقل للحصة الرابعة ↓</button>
@@ -1548,120 +1692,6 @@
             <div class="lesson-finish" data-lesson="4">
               <div class="badge-preview">🏅 <strong>"🔬 المحلّل الكيميائي"</strong> + <strong>"🎓 إتمام رحلة الألكينات"</strong></div>
               <button class="primary-btn" data-lesson-complete="4">إنهاء الحصة الرابعة ✓</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="section__cta">
-          <button class="next-btn" data-next="video" type="button">انتقل لتطبيق الفيديو التفاعلي ↓</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================== 8. الفيديو التفاعلي ====================== -->
-    <section id="video" class="section section--video slide" aria-labelledby="videoTitle">
-      <div class="section__inner">
-        <header class="section__header">
-          <span class="section__num">08</span>
-          <h2 id="videoTitle" class="section__title">الفيديو التفاعلي</h2>
-          <p class="section__lead">شاهد الفيديو وأجب عن الأسئلة التي تظهر في توقيتاتها — لا يمكن تجاوز السؤال إلا بإجابة صحيحة.</p>
-        </header>
-
-        <div class="video-wrapper">
-          <div class="video-stage">
-            <div class="aspect-16-9">
-              <div id="ytPlayer"></div>
-            </div>
-
-            <!-- شريط التحكم المخصّص -->
-            <div class="video-controls" id="videoControls">
-              <button id="playPauseBtn" class="video-btn" aria-label="تشغيل/إيقاف">▶</button>
-              <div class="video-progress" id="videoProgress" tabindex="0" aria-label="شريط تقدّم الفيديو">
-                <div id="videoProgressFill" class="video-progress__fill"></div>
-                <div id="videoMarkers" class="video-progress__markers"></div>
-              </div>
-              <span id="videoTime" class="video-time">00:00 / 00:00</span>
-              <span id="videoScore" class="video-score">⭐ <span id="videoScoreNum">0</span></span>
-            </div>
-
-            <!-- نافذة السؤال المنبثقة -->
-            <div id="questionModal" class="question-modal" aria-hidden="true" role="dialog" aria-labelledby="qmTitle">
-              <div class="question-modal__dialog glass">
-                <div class="question-modal__head">
-                  <span class="qm-tag">سؤال تفاعلي</span>
-                  <span class="qm-time" id="qmTime"></span>
-                </div>
-                <h3 id="qmTitle" class="qm-title"></h3>
-                <div id="qmOptions" class="qm-options" role="radiogroup" aria-label="خيارات الإجابة"></div>
-                <div id="qmFeedback" class="qm-feedback" role="status" aria-live="polite"></div>
-                <div class="qm-actions">
-                  <button id="qmSubmit" class="primary-btn" disabled>تأكيد الإجابة</button>
-                  <button id="qmContinue" class="next-btn" hidden>تابع المشاهدة ▶</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <aside class="video-summary glass">
-            <h3>📊 ملخّص أدائك</h3>
-            <ul id="videoSummaryList" class="summary-list">
-              <li>لم تُجِب عن أي سؤال بعد.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge badge--locked" id="badgeLogical">🎯 العقل المنطقي</span>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================== 5. المختبر الافتراضي ====================== -->
-    <section id="lab" class="section section--lab slide" aria-labelledby="labTitle">
-      <div class="section__inner">
-        <header class="section__header">
-          <span class="section__num">09</span>
-          <h2 id="labTitle" class="section__title">المختبر الافتراضي</h2>
-          <p class="section__lead">تجربة "اختفاء لون ماء البروم" — اختبر الفرق بين الألكان والألكين.</p>
-        </header>
-
-        <div class="lab-stage glass">
-          <div class="lab-bench">
-            <div class="test-tube" data-tube="A">
-              <div class="test-tube__label">أنبوب A</div>
-              <div class="test-tube__liquid" id="tubeA"></div>
-              <div class="test-tube__cap"></div>
-            </div>
-
-            <div class="test-tube" data-tube="B">
-              <div class="test-tube__label">أنبوب B</div>
-              <div class="test-tube__liquid" id="tubeB"></div>
-              <div class="test-tube__cap"></div>
-            </div>
-          </div>
-
-          <div class="lab-controls">
-            <h3>اختر المتفاعل المضاف لكل أنبوب:</h3>
-            <div class="lab-row">
-              <span class="lab-row__name">أنبوب A:</span>
-              <button class="reagent-btn" data-tube="A" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
-              <button class="reagent-btn" data-tube="A" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
-            </div>
-            <div class="lab-row">
-              <span class="lab-row__name">أنبوب B:</span>
-              <button class="reagent-btn" data-tube="B" data-reagent="alkane">⚪ الإيثان (ألكان مشبع)</button>
-              <button class="reagent-btn" data-tube="B" data-reagent="alkene">🟢 الإيثين (ألكين)</button>
-            </div>
-
-            <div id="labFeedback" class="lab-feedback" role="status" aria-live="polite">
-              <p>💡 ابدأ بإضافة متفاعل لكل أنبوب ولاحظ التغير اللوني.</p>
-            </div>
-
-            <div class="lab-question" id="labQuestion" hidden>
-              <h4>سؤال استنتاجي</h4>
-              <p>ما الذي تستنتجه عن نوع الرابطة في كل مركّب؟</p>
-              <textarea id="labAnswer" rows="3" placeholder="اكتب استنتاجك هنا..."></textarea>
-              <button class="primary-btn" id="submitLabAnswer">حفظ الاستنتاج</button>
-              <div id="labAnswerFeedback" class="hint" role="status" aria-live="polite"></div>
             </div>
           </div>
         </div>
@@ -2148,6 +2178,7 @@
   <script src="https://www.youtube.com/iframe_api"></script>
   <script src="js/quiz-engine.js" defer></script>
   <script src="js/video-questions.js" defer></script>
+  <script src="js/ivideo.js" defer></script>
   <script src="js/certificate.js" defer></script>
   <script src="js/lessons.js" defer></script>
   <script src="js/app.js" defer></script>
