@@ -1962,6 +1962,140 @@ kbd, .kbd-inline {
 .rxn--alt { background: rgba(131, 197, 190, 0.18); }
 .rxn--big { font-size: 1.05rem; padding: 14px 18px; }
 
+/* =======================================================
+   صيغ بنائية ملوّنة (sxn — Structural Reaction System)
+   ======================================================= */
+.sxn {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  padding: 14px 20px;
+  background: var(--bg-soft);
+  border: 1px solid rgba(0, 109, 119, 0.18);
+  border-radius: var(--radius-md);
+  margin: 12px 0;
+  font-size: 1.05rem;
+  font-family: 'Courier New', monospace;
+  direction: ltr;
+  overflow-x: auto;
+  line-height: 2;
+}
+[data-theme="dark"] .sxn {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(131, 197, 190, 0.22);
+}
+.sxn--alt { background: rgba(131, 197, 190, 0.1); border-color: rgba(42, 157, 143, 0.3); }
+
+.sxn-mol-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sxn-mol {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+}
+.sxn-mol-name {
+  font-size: 0.64em;
+  color: var(--text-soft);
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  text-align: center;
+  display: block;
+  margin-top: 1px;
+  white-space: nowrap;
+}
+.sxn-plus {
+  color: #6c757d;
+  font-weight: 700;
+  font-size: 1.15em;
+  padding: 0 2px;
+  align-self: center;
+}
+.sxn-arrow {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  color: #6c757d;
+  padding: 0 6px;
+  align-self: center;
+}
+.sxn-cond {
+  font-size: 0.6em;
+  color: var(--text-soft);
+  font-family: 'Cairo', sans-serif;
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ── ألوان الذرّات ── */
+.a-c   { color: #007a87; font-weight: 800; }        /* كربون  — أزرق مخضرّ */
+.a-h   { color: #9aa0a6; }                          /* هيدروجين — رمادي */
+.a-o   { color: #c0392b; font-weight: 700; }        /* أكسجين   — أحمر */
+.a-br  { color: #c85318; font-weight: 700; }        /* بروم    — برتقالي غامق */
+.a-cl  { color: #b06000; font-weight: 700; }        /* كلور    — أصفر غامق */
+.a-na  { color: #2b6cb0; font-weight: 600; }        /* صوديوم  — أزرق */
+.a-cat { color: #7c3aed; font-weight: 900; }        /* كاتيون كربوني C⁺ — بنفسجي */
+.a-bond { color: #495057; }                         /* رابطة أحادية */
+.b-pi   { color: #007a87; font-weight: 900; font-size: 1.08em; } /* رابطة π مزدوجة */
+
+/* ── تمييز التغييرات ── */
+/* رابطة تنكسر / مجموعة تغادر — إطار متقطّع برتقالي */
+.h-break {
+  background: rgba(200, 83, 24, 0.09);
+  border: 1.5px dashed rgba(200, 83, 24, 0.6);
+  border-radius: 4px;
+  padding: 0 3px;
+  margin: 0 1px;
+}
+/* رابطة تتكوّن / ذرّة جديدة — إطار صلب فيروزي */
+.h-form {
+  background: rgba(0, 122, 135, 0.1);
+  border: 1.5px solid rgba(0, 122, 135, 0.5);
+  border-radius: 4px;
+  padding: 0 3px;
+  margin: 0 1px;
+}
+
+/* مفتاح الألوان أسفل المعادلة */
+.sxn-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 0.72em;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  margin: -6px 0 10px;
+  padding: 4px 10px;
+  color: var(--text-soft);
+}
+.sxn-key .h-break,
+.sxn-key .h-form { font-size: 0.88em; padding: 0 5px; }
+
+/* بنية ثنائية الأبعاد للكاتيونات */
+.sxn-2d {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  line-height: 1.5;
+  direction: ltr;
+  padding: 10px 14px;
+  background: var(--bg-soft);
+  border: 1px solid rgba(0, 109, 119, 0.15);
+  border-radius: var(--radius-sm);
+  margin: 6px 0;
+}
+.sxn-2d .sxn-branch {
+  display: flex;
+  align-items: center;
+}
+.sxn-2d .sxn-vert { color: #495057; letter-spacing: 0; }
+
 /* بطاقات تنبيه (Callout) */
 .callout {
   padding: 12px 16px;
