@@ -16,6 +16,9 @@
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <!-- Three.js for 3D molecular animations -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js" defer></script>
+  <script src="js/mol3d.js" defer></script>
 </head>
 <body data-theme="light" data-font-size="medium">
 
@@ -749,6 +752,22 @@
                 <span><span class="h-break" style="font-family:monospace">═</span> رابطة π تنكسر</span>
                 <span><span class="h-form" style="font-family:monospace">H─H</span> ذرّتا هيدروجين جديدتان</span>
               </div>
+              <!-- 3D animation widget -->
+              <div class="mol3d-widget" data-mol3d="hydrogenation">
+                <div class="mol3d-header">
+                  <span class="mol3d-title">🔬 نموذج ثلاثي الأبعاد — إضافة H₂</span>
+                  <div class="mol3d-legend">
+                    <span class="mol3d-atom-tag" style="background:#007a87">C</span>
+                    <span class="mol3d-atom-tag" style="background:#9aa0a6;color:#fff">H</span>
+                  </div>
+                </div>
+                <canvas class="mol3d-canvas" aria-label="تحريك ثلاثي الأبعاد للهدرجة"></canvas>
+                <div class="mol3d-footer">
+                  <button class="tool-btn play-btn" data-mol3d-play>▶ شغّل التفاعل</button>
+                  <button class="tool-btn" data-mol3d-reset>↩ إعادة</button>
+                  <span class="mol3d-status" data-mol3d-status>المتفاعلات</span>
+                </div>
+              </div>
               <div class="callout callout--accent">🏭 <strong>تطبيق صناعي:</strong> صناعة السمن النباتي — هدرجة الزيوت السائلة (غير مشبعة) لإنتاج المارجرين الصلب (مشبع).</div>
             </div>
 
@@ -780,6 +799,23 @@
                 <span><span class="a-br">Br</span> بروم برتقالي</span>
                 <span><span class="h-form" style="font-family:monospace"><span class="a-br">Br</span></span> ذرّتا Br تضافتا (ناتج عديم اللون)</span>
               </div>
+              <!-- 3D animation widget -->
+              <div class="mol3d-widget" data-mol3d="halogenation">
+                <div class="mol3d-header">
+                  <span class="mol3d-title">🔬 نموذج ثلاثي الأبعاد — إضافة Br₂</span>
+                  <div class="mol3d-legend">
+                    <span class="mol3d-atom-tag" style="background:#007a87" title="كربون">C</span>
+                    <span class="mol3d-atom-tag" style="background:#9aa0a6;color:#fff" title="هيدروجين">H</span>
+                    <span class="mol3d-atom-tag" style="background:#c85318" title="بروم">Br</span>
+                  </div>
+                </div>
+                <canvas class="mol3d-canvas" aria-label="تحريك ثلاثي الأبعاد لإضافة البروم على الإيثين"></canvas>
+                <div class="mol3d-footer">
+                  <button class="tool-btn play-btn" data-mol3d-play>▶ شغّل التفاعل</button>
+                  <button class="tool-btn" data-mol3d-reset>↩ إعادة</button>
+                  <span class="mol3d-status" data-mol3d-status>المتفاعلات</span>
+                </div>
+              </div>
               <p class="hint">شاهد المحاكاة الكاملة في قسم «المختبر الافتراضي» 🧪</p>
             </div>
 
@@ -797,6 +833,23 @@
                 <div class="sxn-mol-wrap">
                   <span class="sxn-mol"><span class="a-h">H</span><sub class="a-h">3</sub><span class="a-c">C</span><span class="a-bond">─</span><span class="a-c">C</span><span class="a-h">H</span><sub class="a-h">2</sub><span class="a-bond">─</span><span class="h-form"><span class="a-br">Br</span></span></span>
                   <span class="sxn-mol-name">بروموإيثان</span>
+                </div>
+              </div>
+              <!-- 3D animation: symmetric HBr addition -->
+              <div class="mol3d-widget" data-mol3d="hydrohalogenation">
+                <div class="mol3d-header">
+                  <span class="mol3d-title">🔬 نموذج ثلاثي الأبعاد — إضافة HBr</span>
+                  <div class="mol3d-legend">
+                    <span class="mol3d-atom-tag" style="background:#007a87">C</span>
+                    <span class="mol3d-atom-tag" style="background:#9aa0a6;color:#fff">H</span>
+                    <span class="mol3d-atom-tag" style="background:#c85318">Br</span>
+                  </div>
+                </div>
+                <canvas class="mol3d-canvas" aria-label="تحريك ثلاثي الأبعاد لإضافة HBr"></canvas>
+                <div class="mol3d-footer">
+                  <button class="tool-btn play-btn" data-mol3d-play>▶ شغّل التفاعل</button>
+                  <button class="tool-btn" data-mol3d-reset>↩ إعادة</button>
+                  <span class="mol3d-status" data-mol3d-status>المتفاعلات</span>
                 </div>
               </div>
               <p><strong>الجزيئات غير المتماثلة (هنا تدخل ماركوفنيكوف):</strong></p>
@@ -839,6 +892,23 @@
                 <div class="sxn-mol-wrap">
                   <span class="sxn-mol"><span class="a-h">H</span><sub class="a-h">3</sub><span class="a-c">C</span><span class="a-bond">─</span><span class="a-c">C</span><span class="a-h">H</span><sub class="a-h">2</sub><span class="a-bond">─</span><span class="h-form"><span class="a-o">OH</span></span></span>
                   <span class="sxn-mol-name">إيثانول</span>
+                </div>
+              </div>
+              <!-- 3D animation: hydration -->
+              <div class="mol3d-widget" data-mol3d="hydration">
+                <div class="mol3d-header">
+                  <span class="mol3d-title">🔬 نموذج ثلاثي الأبعاد — إضافة H₂O</span>
+                  <div class="mol3d-legend">
+                    <span class="mol3d-atom-tag" style="background:#007a87">C</span>
+                    <span class="mol3d-atom-tag" style="background:#9aa0a6;color:#fff">H</span>
+                    <span class="mol3d-atom-tag" style="background:#cc2222">O</span>
+                  </div>
+                </div>
+                <canvas class="mol3d-canvas" aria-label="تحريك ثلاثي الأبعاد للإماهة"></canvas>
+                <div class="mol3d-footer">
+                  <button class="tool-btn play-btn" data-mol3d-play>▶ شغّل التفاعل</button>
+                  <button class="tool-btn" data-mol3d-reset>↩ إعادة</button>
+                  <span class="mol3d-status" data-mol3d-status>المتفاعلات</span>
                 </div>
               </div>
               <div class="callout callout--accent">🏭 <strong>تطبيق صناعي:</strong> الإيثانول الصناعي للوقود الحيوي (Bioethanol)، الصناعات الدوائية، والمذيبات.</div>

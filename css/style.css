@@ -2448,6 +2448,120 @@ kbd, .kbd-inline {
 .ul-tight, .ol-tight { margin: 6px 0; padding-inline-start: 22px; }
 .ul-tight li, .ol-tight li { margin: 3px 0; }
 
+/* =======================================================
+   نموذج ثلاثي الأبعاد (mol3d-widget)
+   Three.js molecular animation widget
+   ======================================================= */
+.mol3d-widget {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin: 14px 0;
+  box-shadow: 0 4px 18px rgba(0,109,119,0.08);
+}
+
+.mol3d-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, rgba(0,109,119,0.06), rgba(131,197,190,0.1));
+  border-bottom: 1px solid var(--border);
+  direction: rtl;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mol3d-title {
+  font-size: 0.82em;
+  font-weight: 700;
+  color: var(--primary-color);
+  font-family: 'Cairo', sans-serif;
+  white-space: nowrap;
+}
+
+.mol3d-legend {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.mol3d-atom-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0.6em;
+  font-weight: 800;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  flex-shrink: 0;
+}
+
+.mol3d-canvas {
+  display: block;
+  width: 100%;
+  height: 255px;
+  cursor: default;
+  background: #f0f5f8;
+}
+[data-theme="dark"] .mol3d-canvas { background: #1a2830; }
+
+.mol3d-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  background: var(--bg-soft);
+  border-top: 1px solid var(--border);
+  direction: rtl;
+  flex-wrap: wrap;
+}
+
+.mol3d-status {
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.8em;
+  color: var(--text-soft);
+  margin-inline-start: auto;
+  font-weight: 600;
+}
+.mol3d-status.done { color: var(--success-color); }
+
+/* small play/reset buttons */
+.mol3d-footer .tool-btn {
+  padding: 5px 12px;
+  font-size: 0.8em;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  font-family: 'Cairo', sans-serif;
+  color: var(--text-color);
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.mol3d-footer .tool-btn:hover {
+  background: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+.mol3d-footer .tool-btn.play-btn {
+  background: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+.mol3d-footer .tool-btn.play-btn:hover {
+  background: var(--primary-dark, #005560);
+}
+
+@media (max-width: 600px) {
+  .mol3d-canvas { height: 200px; }
+}
+
 /* الطباعة */
 @media print {
   body * { visibility: hidden; }
